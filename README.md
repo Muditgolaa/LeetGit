@@ -8,21 +8,37 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **2** | 1 | 1 | 0 |
+| **3** | 2 | 1 | 0 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | 🟢 Easy | `Array` `Hash Table` `Sorting` | [C++](0217-contains-duplicate/0217-contains-duplicate.cpp) | 2026-12-06 |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 🟢 Easy | `Hash Table` `String` `Sorting` | [C++](0242-valid-anagram/0242-valid-anagram.cpp) | 2026-12-06 |
 | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | 🟡 Medium | `Hash Table` `String` `Sliding Window` | [C++](0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.cpp) | 2026-12-05 |
 
 ## By topic
 
 <details>
-<summary><b>Hash Table</b> (2)</summary>
+<summary><b>Hash Table</b> (3)</summary>
 
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
+- [242. Valid Anagram](0242-valid-anagram) 🟢
+- [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
+
+</details>
+<details>
+<summary><b>Sorting</b> (2)</summary>
+
+- [217. Contains Duplicate](0217-contains-duplicate) 🟢
+- [242. Valid Anagram](0242-valid-anagram) 🟢
+
+</details>
+<details>
+<summary><b>String</b> (2)</summary>
+
+- [242. Valid Anagram](0242-valid-anagram) 🟢
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
 
 </details>
@@ -34,18 +50,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 </details>
 <details>
 <summary><b>Sliding Window</b> (1)</summary>
-
-- [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
-
-</details>
-<details>
-<summary><b>Sorting</b> (1)</summary>
-
-- [217. Contains Duplicate](0217-contains-duplicate) 🟢
-
-</details>
-<details>
-<summary><b>String</b> (1)</summary>
 
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
 
