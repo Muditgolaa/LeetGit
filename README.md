@@ -8,7 +8,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **13** | 5 | 8 | 0 |
+| **14** | 5 | 8 | 1 |
 
 ## Problems
 
@@ -19,6 +19,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | 🟡 Medium | `Array` `Two Pointers` `Greedy` | [C++](0011-container-with-most-water/0011-container-with-most-water.cpp) | 2026-12-06 |
 | 15 | [3Sum](https://leetcode.com/problems/3sum/) | 🟡 Medium | `Array` `Two Pointers` `Sorting` | [C++](0015-3sum/0015-3sum.cpp) | 2026-12-06 |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 Medium | `Array` `Hash Table` `String` `Sorting` | [C++](0049-group-anagrams/0049-group-anagrams.cpp) | 2026-12-06 |
+| 76 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | 🔴 Hard | `Hash Table` `String` `Sliding Window` | [C++](0076-minimum-window-substring/0076-minimum-window-substring.cpp) | 2026-12-06 |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | 🟢 Easy | `Array` `Dynamic Programming` | [C++](0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.cpp) | 2026-12-06 |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | 🟢 Easy | `Two Pointers` `String` | [C++](0125-valid-palindrome/0125-valid-palindrome.cpp) | 2026-12-06 |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | 🟡 Medium | `Array` `Hash Table` `Union-Find` | [C++](0128-longest-consecutive-sequence/0128-longest-consecutive-sequence.cpp) | 2026-12-06 |
@@ -45,15 +46,27 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Hash Table</b> (8)</summary>
+<summary><b>Hash Table</b> (9)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
 - [49. Group Anagrams](0049-group-anagrams) 🟡
+- [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
 - [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
 - [242. Valid Anagram](0242-valid-anagram) 🟢
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+- [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
+
+</details>
+<details>
+<summary><b>String</b> (6)</summary>
+
+- [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
+- [49. Group Anagrams](0049-group-anagrams) 🟡
+- [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
+- [125. Valid Palindrome](0125-valid-palindrome) 🟢
+- [242. Valid Anagram](0242-valid-anagram) 🟢
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
 
 </details>
@@ -68,12 +81,10 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>String</b> (5)</summary>
+<summary><b>Sliding Window</b> (3)</summary>
 
 - [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
-- [49. Group Anagrams](0049-group-anagrams) 🟡
-- [125. Valid Palindrome](0125-valid-palindrome) 🟢
-- [242. Valid Anagram](0242-valid-anagram) 🟢
+- [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
 
 </details>
@@ -83,13 +94,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
 - [15. 3Sum](0015-3sum) 🟡
 - [125. Valid Palindrome](0125-valid-palindrome) 🟢
-
-</details>
-<details>
-<summary><b>Sliding Window</b> (2)</summary>
-
-- [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
-- [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
 
 </details>
 <details>
