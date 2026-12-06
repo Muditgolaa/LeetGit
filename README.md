@@ -8,13 +8,14 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **12** | 5 | 7 | 0 |
+| **13** | 5 | 8 | 0 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy | `Array` `Hash Table` | [C++](0001-two-sum/0001-two-sum.cpp) | 2026-12-06 |
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | 🟡 Medium | `Hash Table` `String` `Sliding Window` | [C++](0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.cpp) | 2026-12-06 |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | 🟡 Medium | `Array` `Two Pointers` `Greedy` | [C++](0011-container-with-most-water/0011-container-with-most-water.cpp) | 2026-12-06 |
 | 15 | [3Sum](https://leetcode.com/problems/3sum/) | 🟡 Medium | `Array` `Two Pointers` `Sorting` | [C++](0015-3sum/0015-3sum.cpp) | 2026-12-06 |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 Medium | `Array` `Hash Table` `String` `Sorting` | [C++](0049-group-anagrams/0049-group-anagrams.cpp) | 2026-12-06 |
@@ -44,9 +45,10 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Hash Table</b> (7)</summary>
+<summary><b>Hash Table</b> (8)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
+- [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
 - [49. Group Anagrams](0049-group-anagrams) 🟡
 - [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
@@ -66,8 +68,9 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>String</b> (4)</summary>
+<summary><b>String</b> (5)</summary>
 
+- [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
 - [49. Group Anagrams](0049-group-anagrams) 🟡
 - [125. Valid Palindrome](0125-valid-palindrome) 🟢
 - [242. Valid Anagram](0242-valid-anagram) 🟢
@@ -80,6 +83,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
 - [15. 3Sum](0015-3sum) 🟡
 - [125. Valid Palindrome](0125-valid-palindrome) 🟢
+
+</details>
+<details>
+<summary><b>Sliding Window</b> (2)</summary>
+
+- [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
+- [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
 
 </details>
 <details>
@@ -128,12 +138,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Quickselect</b> (1)</summary>
 
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
-
-</details>
-<details>
-<summary><b>Sliding Window</b> (1)</summary>
-
-- [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
 
 </details>
 <details>
