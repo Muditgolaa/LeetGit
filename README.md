@@ -8,13 +8,14 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **10** | 4 | 6 | 0 |
+| **11** | 4 | 7 | 0 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy | `Array` `Hash Table` | [C++](0001-two-sum/0001-two-sum.cpp) | 2026-12-06 |
+| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | 🟡 Medium | `Array` `Two Pointers` `Greedy` | [C++](0011-container-with-most-water/0011-container-with-most-water.cpp) | 2026-12-06 |
 | 15 | [3Sum](https://leetcode.com/problems/3sum/) | 🟡 Medium | `Array` `Two Pointers` `Sorting` | [C++](0015-3sum/0015-3sum.cpp) | 2026-12-06 |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 Medium | `Array` `Hash Table` `String` `Sorting` | [C++](0049-group-anagrams/0049-group-anagrams.cpp) | 2026-12-06 |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | 🟢 Easy | `Two Pointers` `String` | [C++](0125-valid-palindrome/0125-valid-palindrome.cpp) | 2026-12-06 |
@@ -28,9 +29,10 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 ## By topic
 
 <details>
-<summary><b>Array</b> (7)</summary>
+<summary><b>Array</b> (8)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
+- [11. Container With Most Water](0011-container-with-most-water) 🟡
 - [15. 3Sum](0015-3sum) 🟡
 - [49. Group Anagrams](0049-group-anagrams) 🟡
 - [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
@@ -71,8 +73,9 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Two Pointers</b> (2)</summary>
+<summary><b>Two Pointers</b> (3)</summary>
 
+- [11. Container With Most Water](0011-container-with-most-water) 🟡
 - [15. 3Sum](0015-3sum) 🟡
 - [125. Valid Palindrome](0125-valid-palindrome) 🟢
 
@@ -93,6 +96,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Divide and Conquer</b> (1)</summary>
 
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+
+</details>
+<details>
+<summary><b>Greedy</b> (1)</summary>
+
+- [11. Container With Most Water](0011-container-with-most-water) 🟡
 
 </details>
 <details>
