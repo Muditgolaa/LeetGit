@@ -8,7 +8,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **5** | 3 | 2 | 0 |
+| **6** | 3 | 3 | 0 |
 
 ## Problems
 
@@ -18,34 +18,38 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 Medium | `Array` `Hash Table` `String` `Sorting` | [C++](0049-group-anagrams/0049-group-anagrams.cpp) | 2026-12-06 |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | 🟢 Easy | `Array` `Hash Table` `Sorting` | [C++](0217-contains-duplicate/0217-contains-duplicate.cpp) | 2026-12-06 |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 🟢 Easy | `Hash Table` `String` `Sorting` | [C++](0242-valid-anagram/0242-valid-anagram.cpp) | 2026-12-06 |
+| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | 🟡 Medium | `Array` `Hash Table` `Divide and Conquer` `Sorting` `Heap (Priority Queue)` `Bucket Sort` `Counting` `Quickselect` | [C++](0347-top-k-frequent-elements/0347-top-k-frequent-elements.cpp) | 2026-12-06 |
 | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | 🟡 Medium | `Hash Table` `String` `Sliding Window` | [C++](0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.cpp) | 2026-12-05 |
 
 ## By topic
 
 <details>
-<summary><b>Hash Table</b> (5)</summary>
+<summary><b>Hash Table</b> (6)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [49. Group Anagrams](0049-group-anagrams) 🟡
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
 - [242. Valid Anagram](0242-valid-anagram) 🟢
+- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
 
 </details>
 <details>
-<summary><b>Array</b> (3)</summary>
+<summary><b>Array</b> (4)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [49. Group Anagrams](0049-group-anagrams) 🟡
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
+- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
 
 </details>
 <details>
-<summary><b>Sorting</b> (3)</summary>
+<summary><b>Sorting</b> (4)</summary>
 
 - [49. Group Anagrams](0049-group-anagrams) 🟡
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
 - [242. Valid Anagram](0242-valid-anagram) 🟢
+- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
 
 </details>
 <details>
@@ -54,6 +58,36 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [49. Group Anagrams](0049-group-anagrams) 🟡
 - [242. Valid Anagram](0242-valid-anagram) 🟢
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
+
+</details>
+<details>
+<summary><b>Bucket Sort</b> (1)</summary>
+
+- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+
+</details>
+<details>
+<summary><b>Counting</b> (1)</summary>
+
+- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+
+</details>
+<details>
+<summary><b>Divide and Conquer</b> (1)</summary>
+
+- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+
+</details>
+<details>
+<summary><b>Heap (Priority Queue)</b> (1)</summary>
+
+- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+
+</details>
+<details>
+<summary><b>Quickselect</b> (1)</summary>
+
+- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
 
 </details>
 <details>
