@@ -8,7 +8,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **11** | 4 | 7 | 0 |
+| **12** | 5 | 7 | 0 |
 
 ## Problems
 
@@ -18,6 +18,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | 🟡 Medium | `Array` `Two Pointers` `Greedy` | [C++](0011-container-with-most-water/0011-container-with-most-water.cpp) | 2026-12-06 |
 | 15 | [3Sum](https://leetcode.com/problems/3sum/) | 🟡 Medium | `Array` `Two Pointers` `Sorting` | [C++](0015-3sum/0015-3sum.cpp) | 2026-12-06 |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 Medium | `Array` `Hash Table` `String` `Sorting` | [C++](0049-group-anagrams/0049-group-anagrams.cpp) | 2026-12-06 |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | 🟢 Easy | `Array` `Dynamic Programming` | [C++](0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.cpp) | 2026-12-06 |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | 🟢 Easy | `Two Pointers` `String` | [C++](0125-valid-palindrome/0125-valid-palindrome.cpp) | 2026-12-06 |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | 🟡 Medium | `Array` `Hash Table` `Union-Find` | [C++](0128-longest-consecutive-sequence/0128-longest-consecutive-sequence.cpp) | 2026-12-06 |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | 🟢 Easy | `Array` `Hash Table` `Sorting` | [C++](0217-contains-duplicate/0217-contains-duplicate.cpp) | 2026-12-06 |
@@ -29,12 +30,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 ## By topic
 
 <details>
-<summary><b>Array</b> (8)</summary>
+<summary><b>Array</b> (9)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
 - [15. 3Sum](0015-3sum) 🟡
 - [49. Group Anagrams](0049-group-anagrams) 🟡
+- [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
 - [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
 - [238. Product of Array Except Self](0238-product-of-array-except-self) 🟡
@@ -96,6 +98,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Divide and Conquer</b> (1)</summary>
 
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+
+</details>
+<details>
+<summary><b>Dynamic Programming</b> (1)</summary>
+
+- [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
 
 </details>
 <details>
