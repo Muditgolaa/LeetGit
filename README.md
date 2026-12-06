@@ -8,12 +8,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **3** | 2 | 1 | 0 |
+| **4** | 3 | 1 | 0 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy | `Array` `Hash Table` | [C++](0001-two-sum/0001-two-sum.cpp) | 2026-12-06 |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | 🟢 Easy | `Array` `Hash Table` `Sorting` | [C++](0217-contains-duplicate/0217-contains-duplicate.cpp) | 2026-12-06 |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 🟢 Easy | `Hash Table` `String` `Sorting` | [C++](0242-valid-anagram/0242-valid-anagram.cpp) | 2026-12-06 |
 | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | 🟡 Medium | `Hash Table` `String` `Sliding Window` | [C++](0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.cpp) | 2026-12-05 |
@@ -21,11 +22,19 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 ## By topic
 
 <details>
-<summary><b>Hash Table</b> (3)</summary>
+<summary><b>Hash Table</b> (4)</summary>
 
+- [1. Two Sum](0001-two-sum) 🟢
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
 - [242. Valid Anagram](0242-valid-anagram) 🟢
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
+
+</details>
+<details>
+<summary><b>Array</b> (2)</summary>
+
+- [1. Two Sum](0001-two-sum) 🟢
+- [217. Contains Duplicate](0217-contains-duplicate) 🟢
 
 </details>
 <details>
@@ -40,12 +49,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 - [242. Valid Anagram](0242-valid-anagram) 🟢
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
-
-</details>
-<details>
-<summary><b>Array</b> (1)</summary>
-
-- [217. Contains Duplicate](0217-contains-duplicate) 🟢
 
 </details>
 <details>
