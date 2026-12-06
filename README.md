@@ -8,7 +8,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **7** | 3 | 4 | 0 |
+| **8** | 3 | 5 | 0 |
 
 ## Problems
 
@@ -16,6 +16,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | ---: | --- | --- | --- | --- | --- |
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy | `Array` `Hash Table` | [C++](0001-two-sum/0001-two-sum.cpp) | 2026-12-06 |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 Medium | `Array` `Hash Table` `String` `Sorting` | [C++](0049-group-anagrams/0049-group-anagrams.cpp) | 2026-12-06 |
+| 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | 🟡 Medium | `Array` `Hash Table` `Union-Find` | [C++](0128-longest-consecutive-sequence/0128-longest-consecutive-sequence.cpp) | 2026-12-06 |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | 🟢 Easy | `Array` `Hash Table` `Sorting` | [C++](0217-contains-duplicate/0217-contains-duplicate.cpp) | 2026-12-06 |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | 🟡 Medium | `Array` `Prefix Sum` | [C++](0238-product-of-array-except-self/0238-product-of-array-except-self.cpp) | 2026-12-06 |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 🟢 Easy | `Hash Table` `String` `Sorting` | [C++](0242-valid-anagram/0242-valid-anagram.cpp) | 2026-12-06 |
@@ -25,10 +26,11 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 ## By topic
 
 <details>
-<summary><b>Hash Table</b> (6)</summary>
+<summary><b>Hash Table</b> (7)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [49. Group Anagrams](0049-group-anagrams) 🟡
+- [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
 - [242. Valid Anagram](0242-valid-anagram) 🟢
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
@@ -36,10 +38,11 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Array</b> (5)</summary>
+<summary><b>Array</b> (6)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [49. Group Anagrams](0049-group-anagrams) 🟡
+- [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
 - [238. Product of Array Except Self](0238-product-of-array-except-self) 🟡
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
@@ -102,6 +105,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Sliding Window</b> (1)</summary>
 
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
+
+</details>
+<details>
+<summary><b>Union-Find</b> (1)</summary>
+
+- [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
 
 </details>
 
