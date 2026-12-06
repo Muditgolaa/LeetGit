@@ -8,7 +8,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **6** | 3 | 3 | 0 |
+| **7** | 3 | 4 | 0 |
 
 ## Problems
 
@@ -17,6 +17,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy | `Array` `Hash Table` | [C++](0001-two-sum/0001-two-sum.cpp) | 2026-12-06 |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 Medium | `Array` `Hash Table` `String` `Sorting` | [C++](0049-group-anagrams/0049-group-anagrams.cpp) | 2026-12-06 |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | 🟢 Easy | `Array` `Hash Table` `Sorting` | [C++](0217-contains-duplicate/0217-contains-duplicate.cpp) | 2026-12-06 |
+| 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | 🟡 Medium | `Array` `Prefix Sum` | [C++](0238-product-of-array-except-self/0238-product-of-array-except-self.cpp) | 2026-12-06 |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 🟢 Easy | `Hash Table` `String` `Sorting` | [C++](0242-valid-anagram/0242-valid-anagram.cpp) | 2026-12-06 |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | 🟡 Medium | `Array` `Hash Table` `Divide and Conquer` `Sorting` `Heap (Priority Queue)` `Bucket Sort` `Counting` `Quickselect` | [C++](0347-top-k-frequent-elements/0347-top-k-frequent-elements.cpp) | 2026-12-06 |
 | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | 🟡 Medium | `Hash Table` `String` `Sliding Window` | [C++](0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.cpp) | 2026-12-05 |
@@ -35,11 +36,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Array</b> (4)</summary>
+<summary><b>Array</b> (5)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [49. Group Anagrams](0049-group-anagrams) 🟡
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
+- [238. Product of Array Except Self](0238-product-of-array-except-self) 🟡
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
 
 </details>
@@ -82,6 +84,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Heap (Priority Queue)</b> (1)</summary>
 
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+
+</details>
+<details>
+<summary><b>Prefix Sum</b> (1)</summary>
+
+- [238. Product of Array Except Self](0238-product-of-array-except-self) 🟡
 
 </details>
 <details>
