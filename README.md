@@ -8,7 +8,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **19** | 8 | 10 | 1 |
+| **20** | 9 | 10 | 1 |
 
 ## Problems
 
@@ -17,6 +17,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | 🟢 Easy | `String` `Stack` `Bracket Sequences` | [C++](0020-valid-parentheses/0020-valid-parentheses.cpp) | 2026-12-07 |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | 🟡 Medium | `Array` `Binary Search` | [C++](0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.cpp) | 2026-12-07 |
 | 153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | 🟡 Medium | `Array` `Binary Search` | [C++](0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.cpp) | 2026-12-07 |
+| 190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | 🟢 Easy | `Divide and Conquer` `Bit Manipulation` | [C++](0190-reverse-bits/0190-reverse-bits.cpp) | 2026-12-07 |
 | 191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | 🟢 Easy | `Divide and Conquer` `Bit Manipulation` | [C++](0191-number-of-1-bits/0191-number-of-1-bits.cpp) | 2026-12-07 |
 | 338 | [Counting Bits](https://leetcode.com/problems/counting-bits/) | 🟢 Easy | `Dynamic Programming` `Bit Manipulation` | [C++](0338-counting-bits/0338-counting-bits.cpp) | 2026-12-07 |
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy | `Array` `Hash Table` | [C++](0001-two-sum/0001-two-sum.cpp) | 2026-12-06 |
@@ -89,6 +90,22 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Bit Manipulation</b> (3)</summary>
+
+- [190. Reverse Bits](0190-reverse-bits) 🟢
+- [191. Number of 1 Bits](0191-number-of-1-bits) 🟢
+- [338. Counting Bits](0338-counting-bits) 🟢
+
+</details>
+<details>
+<summary><b>Divide and Conquer</b> (3)</summary>
+
+- [190. Reverse Bits](0190-reverse-bits) 🟢
+- [191. Number of 1 Bits](0191-number-of-1-bits) 🟢
+- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+
+</details>
+<details>
 <summary><b>Sliding Window</b> (3)</summary>
 
 - [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
@@ -109,20 +126,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 - [33. Search in Rotated Sorted Array](0033-search-in-rotated-sorted-array) 🟡
 - [153. Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array) 🟡
-
-</details>
-<details>
-<summary><b>Bit Manipulation</b> (2)</summary>
-
-- [191. Number of 1 Bits](0191-number-of-1-bits) 🟢
-- [338. Counting Bits](0338-counting-bits) 🟢
-
-</details>
-<details>
-<summary><b>Divide and Conquer</b> (2)</summary>
-
-- [191. Number of 1 Bits](0191-number-of-1-bits) 🟢
-- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
 
 </details>
 <details>
