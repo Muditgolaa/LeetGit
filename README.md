@@ -8,7 +8,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **21** | 10 | 10 | 1 |
+| **22** | 10 | 11 | 1 |
 
 ## Problems
 
@@ -21,6 +21,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | 191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | 🟢 Easy | `Divide and Conquer` `Bit Manipulation` | [C++](0191-number-of-1-bits/0191-number-of-1-bits.cpp) | 2026-12-07 |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | 🟢 Easy | `Array` `Hash Table` `Math` `Binary Search` `Bit Manipulation` `Sorting` | [C++](0268-missing-number/0268-missing-number.cpp) | 2026-12-07 |
 | 338 | [Counting Bits](https://leetcode.com/problems/counting-bits/) | 🟢 Easy | `Dynamic Programming` `Bit Manipulation` | [C++](0338-counting-bits/0338-counting-bits.cpp) | 2026-12-07 |
+| 371 | [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/) | 🟡 Medium | `Math` `Bit Manipulation` | [C++](0371-sum-of-two-integers/0371-sum-of-two-integers.cpp) | 2026-12-07 |
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy | `Array` `Hash Table` | [C++](0001-two-sum/0001-two-sum.cpp) | 2026-12-06 |
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | 🟡 Medium | `Hash Table` `String` `Sliding Window` | [C++](0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.cpp) | 2026-12-06 |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | 🟡 Medium | `Array` `Two Pointers` `Greedy` | [C++](0011-container-with-most-water/0011-container-with-most-water.cpp) | 2026-12-06 |
@@ -94,12 +95,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Bit Manipulation</b> (4)</summary>
+<summary><b>Bit Manipulation</b> (5)</summary>
 
 - [190. Reverse Bits](0190-reverse-bits) 🟢
 - [191. Number of 1 Bits](0191-number-of-1-bits) 🟢
 - [268. Missing Number](0268-missing-number) 🟢
 - [338. Counting Bits](0338-counting-bits) 🟢
+- [371. Sum of Two Integers](0371-sum-of-two-integers) 🟡
 
 </details>
 <details>
@@ -142,6 +144,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Math</b> (2)</summary>
+
+- [268. Missing Number](0268-missing-number) 🟢
+- [371. Sum of Two Integers](0371-sum-of-two-integers) 🟡
+
+</details>
+<details>
 <summary><b>Bracket Sequences</b> (1)</summary>
 
 - [20. Valid Parentheses](0020-valid-parentheses) 🟢
@@ -169,12 +178,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Heap (Priority Queue)</b> (1)</summary>
 
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
-
-</details>
-<details>
-<summary><b>Math</b> (1)</summary>
-
-- [268. Missing Number](0268-missing-number) 🟢
 
 </details>
 <details>
