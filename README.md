@@ -8,7 +8,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **20** | 9 | 10 | 1 |
+| **21** | 10 | 10 | 1 |
 
 ## Problems
 
@@ -19,6 +19,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | 153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | 🟡 Medium | `Array` `Binary Search` | [C++](0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.cpp) | 2026-12-07 |
 | 190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | 🟢 Easy | `Divide and Conquer` `Bit Manipulation` | [C++](0190-reverse-bits/0190-reverse-bits.cpp) | 2026-12-07 |
 | 191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | 🟢 Easy | `Divide and Conquer` `Bit Manipulation` | [C++](0191-number-of-1-bits/0191-number-of-1-bits.cpp) | 2026-12-07 |
+| 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | 🟢 Easy | `Array` `Hash Table` `Math` `Binary Search` `Bit Manipulation` `Sorting` | [C++](0268-missing-number/0268-missing-number.cpp) | 2026-12-07 |
 | 338 | [Counting Bits](https://leetcode.com/problems/counting-bits/) | 🟢 Easy | `Dynamic Programming` `Bit Manipulation` | [C++](0338-counting-bits/0338-counting-bits.cpp) | 2026-12-07 |
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy | `Array` `Hash Table` | [C++](0001-two-sum/0001-two-sum.cpp) | 2026-12-06 |
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | 🟡 Medium | `Hash Table` `String` `Sliding Window` | [C++](0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.cpp) | 2026-12-06 |
@@ -38,7 +39,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 ## By topic
 
 <details>
-<summary><b>Array</b> (11)</summary>
+<summary><b>Array</b> (12)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
@@ -50,11 +51,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [153. Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array) 🟡
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
 - [238. Product of Array Except Self](0238-product-of-array-except-self) 🟡
+- [268. Missing Number](0268-missing-number) 🟢
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
 
 </details>
 <details>
-<summary><b>Hash Table</b> (9)</summary>
+<summary><b>Hash Table</b> (10)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
@@ -63,6 +65,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
 - [242. Valid Anagram](0242-valid-anagram) 🟢
+- [268. Missing Number](0268-missing-number) 🟢
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
 
@@ -80,21 +83,31 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Sorting</b> (5)</summary>
+<summary><b>Sorting</b> (6)</summary>
 
 - [15. 3Sum](0015-3sum) 🟡
 - [49. Group Anagrams](0049-group-anagrams) 🟡
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
 - [242. Valid Anagram](0242-valid-anagram) 🟢
+- [268. Missing Number](0268-missing-number) 🟢
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
 
 </details>
 <details>
-<summary><b>Bit Manipulation</b> (3)</summary>
+<summary><b>Bit Manipulation</b> (4)</summary>
 
 - [190. Reverse Bits](0190-reverse-bits) 🟢
 - [191. Number of 1 Bits](0191-number-of-1-bits) 🟢
+- [268. Missing Number](0268-missing-number) 🟢
 - [338. Counting Bits](0338-counting-bits) 🟢
+
+</details>
+<details>
+<summary><b>Binary Search</b> (3)</summary>
+
+- [33. Search in Rotated Sorted Array](0033-search-in-rotated-sorted-array) 🟡
+- [153. Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array) 🟡
+- [268. Missing Number](0268-missing-number) 🟢
 
 </details>
 <details>
@@ -119,13 +132,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
 - [15. 3Sum](0015-3sum) 🟡
 - [125. Valid Palindrome](0125-valid-palindrome) 🟢
-
-</details>
-<details>
-<summary><b>Binary Search</b> (2)</summary>
-
-- [33. Search in Rotated Sorted Array](0033-search-in-rotated-sorted-array) 🟡
-- [153. Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array) 🟡
 
 </details>
 <details>
@@ -163,6 +169,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Heap (Priority Queue)</b> (1)</summary>
 
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+
+</details>
+<details>
+<summary><b>Math</b> (1)</summary>
+
+- [268. Missing Number](0268-missing-number) 🟢
 
 </details>
 <details>
