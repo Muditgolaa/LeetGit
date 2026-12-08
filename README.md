@@ -8,13 +8,14 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **24** | 10 | 12 | 1 |
+| **25** | 10 | 13 | 1 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | 🟡 Medium | `Array` `Matrix` `Simulation` | [C++](0054-spiral-matrix/0054-spiral-matrix.cpp) | 2026-12-08 |
+| 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | 🟡 Medium | `Array` `Hash Table` `Matrix` | [C++](0073-set-matrix-zeroes/0073-set-matrix-zeroes.cpp) | 2026-12-08 |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | 🟢 Easy | `String` `Stack` `Bracket Sequences` | [C++](0020-valid-parentheses/0020-valid-parentheses.cpp) | 2026-12-07 |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | 🟡 Medium | `Array` `Binary Search` | [C++](0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.cpp) | 2026-12-07 |
 | 153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | 🟡 Medium | `Array` `Binary Search` | [C++](0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.cpp) | 2026-12-07 |
@@ -42,7 +43,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 ## By topic
 
 <details>
-<summary><b>Array</b> (13)</summary>
+<summary><b>Array</b> (14)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
@@ -50,6 +51,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [33. Search in Rotated Sorted Array](0033-search-in-rotated-sorted-array) 🟡
 - [49. Group Anagrams](0049-group-anagrams) 🟡
 - [54. Spiral Matrix](0054-spiral-matrix) 🟡
+- [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
 - [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
 - [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
 - [153. Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array) 🟡
@@ -60,11 +62,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Hash Table</b> (10)</summary>
+<summary><b>Hash Table</b> (11)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
 - [49. Group Anagrams](0049-group-anagrams) 🟡
+- [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
 - [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
 - [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
@@ -154,6 +157,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Matrix</b> (2)</summary>
+
+- [54. Spiral Matrix](0054-spiral-matrix) 🟡
+- [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
+
+</details>
+<details>
 <summary><b>Bracket Sequences</b> (1)</summary>
 
 - [20. Valid Parentheses](0020-valid-parentheses) 🟢
@@ -181,12 +191,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Heap (Priority Queue)</b> (1)</summary>
 
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
-
-</details>
-<details>
-<summary><b>Matrix</b> (1)</summary>
-
-- [54. Spiral Matrix](0054-spiral-matrix) 🟡
 
 </details>
 <details>
