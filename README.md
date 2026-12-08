@@ -8,7 +8,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **28** | 13 | 13 | 1 |
+| **29** | 14 | 13 | 1 |
 
 ## Problems
 
@@ -19,6 +19,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | 100 | [Same Tree](https://leetcode.com/problems/same-tree/) | 🟢 Easy | `Tree` `Depth-First Search` `Breadth-First Search` `Binary Tree` | [C++](0100-same-tree/0100-same-tree.cpp) | 2026-12-08 |
 | 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | 🟢 Easy | `Tree` `Depth-First Search` `Breadth-First Search` `Binary Tree` | [C++](0104-maximum-depth-of-binary-tree/0104-maximum-depth-of-binary-tree.cpp) | 2026-12-08 |
 | 226 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | 🟢 Easy | `Tree` `Depth-First Search` `Breadth-First Search` `Binary Tree` | [C++](0226-invert-binary-tree/0226-invert-binary-tree.cpp) | 2026-12-08 |
+| 572 | [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/) | 🟢 Easy | `Tree` `Depth-First Search` `String Matching` `Binary Tree` `Hash Function` | [C++](0572-subtree-of-another-tree/0572-subtree-of-another-tree.cpp) | 2026-12-08 |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | 🟢 Easy | `String` `Stack` `Bracket Sequences` | [C++](0020-valid-parentheses/0020-valid-parentheses.cpp) | 2026-12-07 |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | 🟡 Medium | `Array` `Binary Search` | [C++](0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.cpp) | 2026-12-07 |
 | 153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | 🟡 Medium | `Array` `Binary Search` | [C++](0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.cpp) | 2026-12-07 |
@@ -114,6 +115,33 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Binary Tree</b> (4)</summary>
+
+- [100. Same Tree](0100-same-tree) 🟢
+- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
+- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
+- [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
+
+</details>
+<details>
+<summary><b>Depth-First Search</b> (4)</summary>
+
+- [100. Same Tree](0100-same-tree) 🟢
+- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
+- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
+- [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
+
+</details>
+<details>
+<summary><b>Tree</b> (4)</summary>
+
+- [100. Same Tree](0100-same-tree) 🟢
+- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
+- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
+- [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
+
+</details>
+<details>
 <summary><b>Binary Search</b> (3)</summary>
 
 - [33. Search in Rotated Sorted Array](0033-search-in-rotated-sorted-array) 🟡
@@ -122,23 +150,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Binary Tree</b> (3)</summary>
-
-- [100. Same Tree](0100-same-tree) 🟢
-- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
-- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
-
-</details>
-<details>
 <summary><b>Breadth-First Search</b> (3)</summary>
-
-- [100. Same Tree](0100-same-tree) 🟢
-- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
-- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
-
-</details>
-<details>
-<summary><b>Depth-First Search</b> (3)</summary>
 
 - [100. Same Tree](0100-same-tree) 🟢
 - [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
@@ -159,14 +171,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
 - [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
-
-</details>
-<details>
-<summary><b>Tree</b> (3)</summary>
-
-- [100. Same Tree](0100-same-tree) 🟢
-- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
-- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
 
 </details>
 <details>
@@ -223,6 +227,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Hash Function</b> (1)</summary>
+
+- [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
+
+</details>
+<details>
 <summary><b>Heap (Priority Queue)</b> (1)</summary>
 
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
@@ -250,6 +260,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Stack</b> (1)</summary>
 
 - [20. Valid Parentheses](0020-valid-parentheses) 🟢
+
+</details>
+<details>
+<summary><b>String Matching</b> (1)</summary>
+
+- [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
 
 </details>
 <details>
