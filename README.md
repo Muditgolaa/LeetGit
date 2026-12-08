@@ -8,7 +8,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **26** | 11 | 13 | 1 |
+| **27** | 12 | 13 | 1 |
 
 ## Problems
 
@@ -16,6 +16,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | ---: | --- | --- | --- | --- | --- |
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | 🟡 Medium | `Array` `Matrix` `Simulation` | [C++](0054-spiral-matrix/0054-spiral-matrix.cpp) | 2026-12-08 |
 | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | 🟡 Medium | `Array` `Hash Table` `Matrix` | [C++](0073-set-matrix-zeroes/0073-set-matrix-zeroes.cpp) | 2026-12-08 |
+| 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | 🟢 Easy | `Tree` `Depth-First Search` `Breadth-First Search` `Binary Tree` | [C++](0104-maximum-depth-of-binary-tree/0104-maximum-depth-of-binary-tree.cpp) | 2026-12-08 |
 | 226 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | 🟢 Easy | `Tree` `Depth-First Search` `Breadth-First Search` `Binary Tree` | [C++](0226-invert-binary-tree/0226-invert-binary-tree.cpp) | 2026-12-08 |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | 🟢 Easy | `String` `Stack` `Bracket Sequences` | [C++](0020-valid-parentheses/0020-valid-parentheses.cpp) | 2026-12-07 |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | 🟡 Medium | `Array` `Binary Search` | [C++](0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.cpp) | 2026-12-07 |
@@ -144,6 +145,27 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Binary Tree</b> (2)</summary>
+
+- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
+- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
+
+</details>
+<details>
+<summary><b>Breadth-First Search</b> (2)</summary>
+
+- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
+- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
+
+</details>
+<details>
+<summary><b>Depth-First Search</b> (2)</summary>
+
+- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
+- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
+
+</details>
+<details>
 <summary><b>Dynamic Programming</b> (2)</summary>
 
 - [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
@@ -165,8 +187,9 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Binary Tree</b> (1)</summary>
+<summary><b>Tree</b> (2)</summary>
 
+- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
 - [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
 
 </details>
@@ -174,12 +197,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Bracket Sequences</b> (1)</summary>
 
 - [20. Valid Parentheses](0020-valid-parentheses) 🟢
-
-</details>
-<details>
-<summary><b>Breadth-First Search</b> (1)</summary>
-
-- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
 
 </details>
 <details>
@@ -192,12 +209,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Counting</b> (1)</summary>
 
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
-
-</details>
-<details>
-<summary><b>Depth-First Search</b> (1)</summary>
-
-- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
 
 </details>
 <details>
@@ -234,12 +245,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Stack</b> (1)</summary>
 
 - [20. Valid Parentheses](0020-valid-parentheses) 🟢
-
-</details>
-<details>
-<summary><b>Tree</b> (1)</summary>
-
-- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
 
 </details>
 <details>
