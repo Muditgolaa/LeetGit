@@ -8,12 +8,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **22** | 10 | 11 | 1 |
+| **24** | 10 | 12 | 1 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
+| 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | 🟡 Medium | `Array` `Matrix` `Simulation` | [C++](0054-spiral-matrix/0054-spiral-matrix.cpp) | 2026-12-08 |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | 🟢 Easy | `String` `Stack` `Bracket Sequences` | [C++](0020-valid-parentheses/0020-valid-parentheses.cpp) | 2026-12-07 |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | 🟡 Medium | `Array` `Binary Search` | [C++](0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.cpp) | 2026-12-07 |
 | 153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | 🟡 Medium | `Array` `Binary Search` | [C++](0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.cpp) | 2026-12-07 |
@@ -36,17 +37,19 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 🟢 Easy | `Hash Table` `String` `Sorting` | [C++](0242-valid-anagram/0242-valid-anagram.cpp) | 2026-12-06 |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | 🟡 Medium | `Array` `Hash Table` `Divide and Conquer` `Sorting` `Heap (Priority Queue)` `Bucket Sort` `Counting` `Quickselect` | [C++](0347-top-k-frequent-elements/0347-top-k-frequent-elements.cpp) | 2026-12-06 |
 | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | 🟡 Medium | `Hash Table` `String` `Sliding Window` | [C++](0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.cpp) | 2026-12-05 |
+| 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | — |  | [C++](0048-rotate-image/0048-rotate-image.cpp) |  |
 
 ## By topic
 
 <details>
-<summary><b>Array</b> (12)</summary>
+<summary><b>Array</b> (13)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
 - [15. 3Sum](0015-3sum) 🟡
 - [33. Search in Rotated Sorted Array](0033-search-in-rotated-sorted-array) 🟡
 - [49. Group Anagrams](0049-group-anagrams) 🟡
+- [54. Spiral Matrix](0054-spiral-matrix) 🟡
 - [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
 - [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
 - [153. Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array) 🟡
@@ -181,6 +184,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Matrix</b> (1)</summary>
+
+- [54. Spiral Matrix](0054-spiral-matrix) 🟡
+
+</details>
+<details>
 <summary><b>Prefix Sum</b> (1)</summary>
 
 - [238. Product of Array Except Self](0238-product-of-array-except-self) 🟡
@@ -190,6 +199,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Quickselect</b> (1)</summary>
 
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+
+</details>
+<details>
+<summary><b>Simulation</b> (1)</summary>
+
+- [54. Spiral Matrix](0054-spiral-matrix) 🟡
 
 </details>
 <details>
