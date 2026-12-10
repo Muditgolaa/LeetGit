@@ -8,12 +8,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **30** | 15 | 13 | 1 |
+| **31** | 16 | 13 | 1 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
+| 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | 🟢 Easy | `Linked List` `Recursion` | [C++](0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.cpp) | 2026-12-10 |
 | 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | 🟢 Easy | `Linked List` `Recursion` | [C++](0206-reverse-linked-list/0206-reverse-linked-list.cpp) | 2026-12-09 |
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | 🟡 Medium | `Array` `Matrix` `Simulation` | [C++](0054-spiral-matrix/0054-spiral-matrix.cpp) | 2026-12-08 |
 | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | 🟡 Medium | `Array` `Hash Table` `Matrix` | [C++](0073-set-matrix-zeroes/0073-set-matrix-zeroes.cpp) | 2026-12-08 |
@@ -190,6 +191,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Linked List</b> (2)</summary>
+
+- [21. Merge Two Sorted Lists](0021-merge-two-sorted-lists) 🟢
+- [206. Reverse Linked List](0206-reverse-linked-list) 🟢
+
+</details>
+<details>
 <summary><b>Math</b> (2)</summary>
 
 - [268. Missing Number](0268-missing-number) 🟢
@@ -201,6 +209,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 - [54. Spiral Matrix](0054-spiral-matrix) 🟡
 - [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
+
+</details>
+<details>
+<summary><b>Recursion</b> (2)</summary>
+
+- [21. Merge Two Sorted Lists](0021-merge-two-sorted-lists) 🟢
+- [206. Reverse Linked List](0206-reverse-linked-list) 🟢
 
 </details>
 <details>
@@ -240,12 +255,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Linked List</b> (1)</summary>
-
-- [206. Reverse Linked List](0206-reverse-linked-list) 🟢
-
-</details>
-<details>
 <summary><b>Prefix Sum</b> (1)</summary>
 
 - [238. Product of Array Except Self](0238-product-of-array-except-self) 🟡
@@ -255,12 +264,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Quickselect</b> (1)</summary>
 
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
-
-</details>
-<details>
-<summary><b>Recursion</b> (1)</summary>
-
-- [206. Reverse Linked List](0206-reverse-linked-list) 🟢
 
 </details>
 <details>
