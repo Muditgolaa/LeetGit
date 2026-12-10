@@ -8,12 +8,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **33** | 17 | 14 | 1 |
+| **34** | 17 | 15 | 1 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
+| 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | 🟡 Medium | `Linked List` `Two Pointers` | [C++](0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.cpp) | 2026-12-10 |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | 🟢 Easy | `Linked List` `Recursion` | [C++](0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.cpp) | 2026-12-10 |
 | 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | 🟢 Easy | `Hash Table` `Linked List` `Two Pointers` `Floyd's Cycle Finding Algorithm` | [C++](0141-linked-list-cycle/0141-linked-list-cycle.cpp) | 2026-12-10 |
 | 143 | [Reorder List](https://leetcode.com/problems/reorder-list/) | 🟡 Medium | `Linked List` `Two Pointers` `Stack` `Recursion` | [C++](0143-reorder-list/0143-reorder-list.cpp) | 2026-12-10 |
@@ -110,6 +111,17 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Two Pointers</b> (6)</summary>
+
+- [11. Container With Most Water](0011-container-with-most-water) 🟡
+- [15. 3Sum](0015-3sum) 🟡
+- [19. Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list) 🟡
+- [125. Valid Palindrome](0125-valid-palindrome) 🟢
+- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
+- [143. Reorder List](0143-reorder-list) 🟡
+
+</details>
+<details>
 <summary><b>Bit Manipulation</b> (5)</summary>
 
 - [190. Reverse Bits](0190-reverse-bits) 🟢
@@ -120,13 +132,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Two Pointers</b> (5)</summary>
+<summary><b>Linked List</b> (5)</summary>
 
-- [11. Container With Most Water](0011-container-with-most-water) 🟡
-- [15. 3Sum](0015-3sum) 🟡
-- [125. Valid Palindrome](0125-valid-palindrome) 🟢
+- [19. Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list) 🟡
+- [21. Merge Two Sorted Lists](0021-merge-two-sorted-lists) 🟢
 - [141. Linked List Cycle](0141-linked-list-cycle) 🟢
 - [143. Reorder List](0143-reorder-list) 🟡
+- [206. Reverse Linked List](0206-reverse-linked-list) 🟢
 
 </details>
 <details>
@@ -145,15 +157,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
 - [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
 - [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
-
-</details>
-<details>
-<summary><b>Linked List</b> (4)</summary>
-
-- [21. Merge Two Sorted Lists](0021-merge-two-sorted-lists) 🟢
-- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
-- [143. Reorder List](0143-reorder-list) 🟡
-- [206. Reverse Linked List](0206-reverse-linked-list) 🟢
 
 </details>
 <details>
