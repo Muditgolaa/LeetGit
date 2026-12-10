@@ -8,7 +8,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **34** | 17 | 15 | 1 |
+| **35** | 17 | 15 | 2 |
 
 ## Problems
 
@@ -16,6 +16,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | ---: | --- | --- | --- | --- | --- |
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | 🟡 Medium | `Linked List` `Two Pointers` | [C++](0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.cpp) | 2026-12-10 |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | 🟢 Easy | `Linked List` `Recursion` | [C++](0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.cpp) | 2026-12-10 |
+| 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | 🔴 Hard | `Linked List` `Divide and Conquer` `Heap (Priority Queue)` `Merge Sort` `Tournament Sort` | [C++](0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.cpp) | 2026-12-10 |
 | 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | 🟢 Easy | `Hash Table` `Linked List` `Two Pointers` `Floyd's Cycle Finding Algorithm` | [C++](0141-linked-list-cycle/0141-linked-list-cycle.cpp) | 2026-12-10 |
 | 143 | [Reorder List](https://leetcode.com/problems/reorder-list/) | 🟡 Medium | `Linked List` `Two Pointers` `Stack` `Recursion` | [C++](0143-reorder-list/0143-reorder-list.cpp) | 2026-12-10 |
 | 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | 🟢 Easy | `Linked List` `Recursion` | [C++](0206-reverse-linked-list/0206-reverse-linked-list.cpp) | 2026-12-09 |
@@ -100,6 +101,17 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Linked List</b> (6)</summary>
+
+- [19. Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list) 🟡
+- [21. Merge Two Sorted Lists](0021-merge-two-sorted-lists) 🟢
+- [23. Merge k Sorted Lists](0023-merge-k-sorted-lists) 🔴
+- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
+- [143. Reorder List](0143-reorder-list) 🟡
+- [206. Reverse Linked List](0206-reverse-linked-list) 🟢
+
+</details>
+<details>
 <summary><b>Sorting</b> (6)</summary>
 
 - [15. 3Sum](0015-3sum) 🟡
@@ -132,16 +144,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Linked List</b> (5)</summary>
-
-- [19. Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list) 🟡
-- [21. Merge Two Sorted Lists](0021-merge-two-sorted-lists) 🟢
-- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
-- [143. Reorder List](0143-reorder-list) 🟡
-- [206. Reverse Linked List](0206-reverse-linked-list) 🟢
-
-</details>
-<details>
 <summary><b>Binary Tree</b> (4)</summary>
 
 - [100. Same Tree](0100-same-tree) 🟢
@@ -157,6 +159,15 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
 - [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
 - [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
+
+</details>
+<details>
+<summary><b>Divide and Conquer</b> (4)</summary>
+
+- [23. Merge k Sorted Lists](0023-merge-k-sorted-lists) 🔴
+- [190. Reverse Bits](0190-reverse-bits) 🟢
+- [191. Number of 1 Bits](0191-number-of-1-bits) 🟢
+- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
 
 </details>
 <details>
@@ -185,14 +196,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Divide and Conquer</b> (3)</summary>
-
-- [190. Reverse Bits](0190-reverse-bits) 🟢
-- [191. Number of 1 Bits](0191-number-of-1-bits) 🟢
-- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
-
-</details>
-<details>
 <summary><b>Recursion</b> (3)</summary>
 
 - [21. Merge Two Sorted Lists](0021-merge-two-sorted-lists) 🟢
@@ -213,6 +216,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 - [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
 - [338. Counting Bits](0338-counting-bits) 🟢
+
+</details>
+<details>
+<summary><b>Heap (Priority Queue)</b> (2)</summary>
+
+- [23. Merge k Sorted Lists](0023-merge-k-sorted-lists) 🔴
+- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
 
 </details>
 <details>
@@ -273,9 +283,9 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Heap (Priority Queue)</b> (1)</summary>
+<summary><b>Merge Sort</b> (1)</summary>
 
-- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+- [23. Merge k Sorted Lists](0023-merge-k-sorted-lists) 🔴
 
 </details>
 <details>
@@ -300,6 +310,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>String Matching</b> (1)</summary>
 
 - [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
+
+</details>
+<details>
+<summary><b>Tournament Sort</b> (1)</summary>
+
+- [23. Merge k Sorted Lists](0023-merge-k-sorted-lists) 🔴
 
 </details>
 <details>
