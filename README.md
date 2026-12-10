@@ -8,13 +8,14 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **31** | 16 | 13 | 1 |
+| **32** | 17 | 13 | 1 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | 🟢 Easy | `Linked List` `Recursion` | [C++](0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.cpp) | 2026-12-10 |
+| 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | 🟢 Easy | `Hash Table` `Linked List` `Two Pointers` `Floyd's Cycle Finding Algorithm` | [C++](0141-linked-list-cycle/0141-linked-list-cycle.cpp) | 2026-12-10 |
 | 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | 🟢 Easy | `Linked List` `Recursion` | [C++](0206-reverse-linked-list/0206-reverse-linked-list.cpp) | 2026-12-09 |
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | 🟡 Medium | `Array` `Matrix` `Simulation` | [C++](0054-spiral-matrix/0054-spiral-matrix.cpp) | 2026-12-08 |
 | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | 🟡 Medium | `Array` `Hash Table` `Matrix` | [C++](0073-set-matrix-zeroes/0073-set-matrix-zeroes.cpp) | 2026-12-08 |
@@ -68,7 +69,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Hash Table</b> (11)</summary>
+<summary><b>Hash Table</b> (12)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
@@ -76,6 +77,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
 - [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
 - [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
+- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
 - [242. Valid Anagram](0242-valid-anagram) 🟢
 - [268. Missing Number](0268-missing-number) 🟢
@@ -144,6 +146,15 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Two Pointers</b> (4)</summary>
+
+- [11. Container With Most Water](0011-container-with-most-water) 🟡
+- [15. 3Sum](0015-3sum) 🟡
+- [125. Valid Palindrome](0125-valid-palindrome) 🟢
+- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
+
+</details>
+<details>
 <summary><b>Binary Search</b> (3)</summary>
 
 - [33. Search in Rotated Sorted Array](0033-search-in-rotated-sorted-array) 🟡
@@ -168,6 +179,14 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Linked List</b> (3)</summary>
+
+- [21. Merge Two Sorted Lists](0021-merge-two-sorted-lists) 🟢
+- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
+- [206. Reverse Linked List](0206-reverse-linked-list) 🟢
+
+</details>
+<details>
 <summary><b>Sliding Window</b> (3)</summary>
 
 - [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
@@ -176,25 +195,10 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Two Pointers</b> (3)</summary>
-
-- [11. Container With Most Water](0011-container-with-most-water) 🟡
-- [15. 3Sum](0015-3sum) 🟡
-- [125. Valid Palindrome](0125-valid-palindrome) 🟢
-
-</details>
-<details>
 <summary><b>Dynamic Programming</b> (2)</summary>
 
 - [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
 - [338. Counting Bits](0338-counting-bits) 🟢
-
-</details>
-<details>
-<summary><b>Linked List</b> (2)</summary>
-
-- [21. Merge Two Sorted Lists](0021-merge-two-sorted-lists) 🟢
-- [206. Reverse Linked List](0206-reverse-linked-list) 🟢
 
 </details>
 <details>
@@ -234,6 +238,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Counting</b> (1)</summary>
 
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+
+</details>
+<details>
+<summary><b>Floyd's Cycle Finding Algorithm</b> (1)</summary>
+
+- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
 
 </details>
 <details>
