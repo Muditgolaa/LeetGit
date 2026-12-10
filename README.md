@@ -8,7 +8,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **32** | 17 | 13 | 1 |
+| **33** | 17 | 14 | 1 |
 
 ## Problems
 
@@ -16,6 +16,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | ---: | --- | --- | --- | --- | --- |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | 🟢 Easy | `Linked List` `Recursion` | [C++](0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.cpp) | 2026-12-10 |
 | 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | 🟢 Easy | `Hash Table` `Linked List` `Two Pointers` `Floyd's Cycle Finding Algorithm` | [C++](0141-linked-list-cycle/0141-linked-list-cycle.cpp) | 2026-12-10 |
+| 143 | [Reorder List](https://leetcode.com/problems/reorder-list/) | 🟡 Medium | `Linked List` `Two Pointers` `Stack` `Recursion` | [C++](0143-reorder-list/0143-reorder-list.cpp) | 2026-12-10 |
 | 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | 🟢 Easy | `Linked List` `Recursion` | [C++](0206-reverse-linked-list/0206-reverse-linked-list.cpp) | 2026-12-09 |
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | 🟡 Medium | `Array` `Matrix` `Simulation` | [C++](0054-spiral-matrix/0054-spiral-matrix.cpp) | 2026-12-08 |
 | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | 🟡 Medium | `Array` `Hash Table` `Matrix` | [C++](0073-set-matrix-zeroes/0073-set-matrix-zeroes.cpp) | 2026-12-08 |
@@ -119,6 +120,16 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Two Pointers</b> (5)</summary>
+
+- [11. Container With Most Water](0011-container-with-most-water) 🟡
+- [15. 3Sum](0015-3sum) 🟡
+- [125. Valid Palindrome](0125-valid-palindrome) 🟢
+- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
+- [143. Reorder List](0143-reorder-list) 🟡
+
+</details>
+<details>
 <summary><b>Binary Tree</b> (4)</summary>
 
 - [100. Same Tree](0100-same-tree) 🟢
@@ -137,21 +148,21 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Linked List</b> (4)</summary>
+
+- [21. Merge Two Sorted Lists](0021-merge-two-sorted-lists) 🟢
+- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
+- [143. Reorder List](0143-reorder-list) 🟡
+- [206. Reverse Linked List](0206-reverse-linked-list) 🟢
+
+</details>
+<details>
 <summary><b>Tree</b> (4)</summary>
 
 - [100. Same Tree](0100-same-tree) 🟢
 - [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
 - [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
 - [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
-
-</details>
-<details>
-<summary><b>Two Pointers</b> (4)</summary>
-
-- [11. Container With Most Water](0011-container-with-most-water) 🟡
-- [15. 3Sum](0015-3sum) 🟡
-- [125. Valid Palindrome](0125-valid-palindrome) 🟢
-- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
 
 </details>
 <details>
@@ -179,10 +190,10 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Linked List</b> (3)</summary>
+<summary><b>Recursion</b> (3)</summary>
 
 - [21. Merge Two Sorted Lists](0021-merge-two-sorted-lists) 🟢
-- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
+- [143. Reorder List](0143-reorder-list) 🟡
 - [206. Reverse Linked List](0206-reverse-linked-list) 🟢
 
 </details>
@@ -216,10 +227,10 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Recursion</b> (2)</summary>
+<summary><b>Stack</b> (2)</summary>
 
-- [21. Merge Two Sorted Lists](0021-merge-two-sorted-lists) 🟢
-- [206. Reverse Linked List](0206-reverse-linked-list) 🟢
+- [20. Valid Parentheses](0020-valid-parentheses) 🟢
+- [143. Reorder List](0143-reorder-list) 🟡
 
 </details>
 <details>
@@ -280,12 +291,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Simulation</b> (1)</summary>
 
 - [54. Spiral Matrix](0054-spiral-matrix) 🟡
-
-</details>
-<details>
-<summary><b>Stack</b> (1)</summary>
-
-- [20. Valid Parentheses](0020-valid-parentheses) 🟢
 
 </details>
 <details>
