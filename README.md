@@ -8,13 +8,14 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **36** | 17 | 16 | 2 |
+| **37** | 17 | 17 | 2 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
 | 235 | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | 🟡 Medium | `Tree` `Depth-First Search` `Binary Search Tree` `Binary Tree` `Binary Lifting` `Lowest Common Ancestor` | [C++](0235-lowest-common-ancestor-of-a-binary-search-tree/0235-lowest-common-ancestor-of-a-binary-search-tree.cpp) | 2026-12-11 |
+| 236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | 🟡 Medium | `Tree` `Depth-First Search` `Binary Tree` `Binary Lifting` `Lowest Common Ancestor` | [C++](0236-lowest-common-ancestor-of-a-binary-tree/0236-lowest-common-ancestor-of-a-binary-tree.cpp) | 2026-12-11 |
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | 🟡 Medium | `Linked List` `Two Pointers` | [C++](0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.cpp) | 2026-12-10 |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | 🟢 Easy | `Linked List` `Recursion` | [C++](0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.cpp) | 2026-12-10 |
 | 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | 🔴 Hard | `Linked List` `Divide and Conquer` `Heap (Priority Queue)` `Merge Sort` `Tournament Sort` | [C++](0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.cpp) | 2026-12-10 |
@@ -102,6 +103,28 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Binary Tree</b> (6)</summary>
+
+- [100. Same Tree](0100-same-tree) 🟢
+- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
+- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
+- [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
+- [236. Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree) 🟡
+- [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
+
+</details>
+<details>
+<summary><b>Depth-First Search</b> (6)</summary>
+
+- [100. Same Tree](0100-same-tree) 🟢
+- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
+- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
+- [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
+- [236. Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree) 🟡
+- [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
+
+</details>
+<details>
 <summary><b>Linked List</b> (6)</summary>
 
 - [19. Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list) 🟡
@@ -124,6 +147,17 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Tree</b> (6)</summary>
+
+- [100. Same Tree](0100-same-tree) 🟢
+- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
+- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
+- [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
+- [236. Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree) 🟡
+- [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
+
+</details>
+<details>
 <summary><b>Two Pointers</b> (6)</summary>
 
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
@@ -135,16 +169,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Binary Tree</b> (5)</summary>
-
-- [100. Same Tree](0100-same-tree) 🟢
-- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
-- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
-- [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
-- [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
-
-</details>
-<details>
 <summary><b>Bit Manipulation</b> (5)</summary>
 
 - [190. Reverse Bits](0190-reverse-bits) 🟢
@@ -152,26 +176,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [268. Missing Number](0268-missing-number) 🟢
 - [338. Counting Bits](0338-counting-bits) 🟢
 - [371. Sum of Two Integers](0371-sum-of-two-integers) 🟡
-
-</details>
-<details>
-<summary><b>Depth-First Search</b> (5)</summary>
-
-- [100. Same Tree](0100-same-tree) 🟢
-- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
-- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
-- [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
-- [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
-
-</details>
-<details>
-<summary><b>Tree</b> (5)</summary>
-
-- [100. Same Tree](0100-same-tree) 🟢
-- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
-- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
-- [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
-- [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
 
 </details>
 <details>
@@ -216,6 +220,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Binary Lifting</b> (2)</summary>
+
+- [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
+- [236. Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree) 🟡
+
+</details>
+<details>
 <summary><b>Dynamic Programming</b> (2)</summary>
 
 - [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
@@ -227,6 +238,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 - [23. Merge k Sorted Lists](0023-merge-k-sorted-lists) 🔴
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+
+</details>
+<details>
+<summary><b>Lowest Common Ancestor</b> (2)</summary>
+
+- [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
+- [236. Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree) 🟡
 
 </details>
 <details>
@@ -248,12 +266,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 - [20. Valid Parentheses](0020-valid-parentheses) 🟢
 - [143. Reorder List](0143-reorder-list) 🟡
-
-</details>
-<details>
-<summary><b>Binary Lifting</b> (1)</summary>
-
-- [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
 
 </details>
 <details>
@@ -296,12 +308,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Hash Function</b> (1)</summary>
 
 - [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
-
-</details>
-<details>
-<summary><b>Lowest Common Ancestor</b> (1)</summary>
-
-- [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
 
 </details>
 <details>
