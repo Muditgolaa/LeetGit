@@ -8,7 +8,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **41** | 17 | 21 | 2 |
+| **42** | 17 | 21 | 3 |
 
 ## Problems
 
@@ -17,6 +17,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | 🟡 Medium | `Tree` `Depth-First Search` `Binary Search Tree` `Binary Tree` | [C++](0098-validate-binary-search-tree/0098-validate-binary-search-tree.cpp) | 2026-12-11 |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | 🟡 Medium | `Tree` `Breadth-First Search` `Binary Tree` | [C++](0102-binary-tree-level-order-traversal/0102-binary-tree-level-order-traversal.cpp) | 2026-12-11 |
 | 105 | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | 🟡 Medium | `Array` `Hash Table` `Divide and Conquer` `Tree` `Binary Tree` | [C++](0105-construct-binary-tree-from-preorder-and-inorder-traversal/0105-construct-binary-tree-from-preorder-and-inorder-traversal.cpp) | 2026-12-11 |
+| 124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | 🔴 Hard | `Dynamic Programming` `Tree` `Depth-First Search` `Binary Tree` `DP on Trees` | [C++](0124-binary-tree-maximum-path-sum/0124-binary-tree-maximum-path-sum.cpp) | 2026-12-11 |
 | 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | 🟡 Medium | `Tree` `Depth-First Search` `Binary Search Tree` `Binary Tree` | [C++](0230-kth-smallest-element-in-a-bst/0230-kth-smallest-element-in-a-bst.cpp) | 2026-12-11 |
 | 235 | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | 🟡 Medium | `Tree` `Depth-First Search` `Binary Search Tree` `Binary Tree` `Binary Lifting` `Lowest Common Ancestor` | [C++](0235-lowest-common-ancestor-of-a-binary-search-tree/0235-lowest-common-ancestor-of-a-binary-search-tree.cpp) | 2026-12-11 |
 | 236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | 🟡 Medium | `Tree` `Depth-First Search` `Binary Tree` `Binary Lifting` `Lowest Common Ancestor` | [C++](0236-lowest-common-ancestor-of-a-binary-tree/0236-lowest-common-ancestor-of-a-binary-tree.cpp) | 2026-12-11 |
@@ -97,13 +98,14 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Binary Tree</b> (10)</summary>
+<summary><b>Binary Tree</b> (11)</summary>
 
 - [98. Validate Binary Search Tree](0098-validate-binary-search-tree) 🟡
 - [100. Same Tree](0100-same-tree) 🟢
 - [102. Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal) 🟡
 - [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
 - [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
+- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
 - [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
 - [230. Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst) 🟡
 - [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
@@ -112,13 +114,14 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Tree</b> (10)</summary>
+<summary><b>Tree</b> (11)</summary>
 
 - [98. Validate Binary Search Tree](0098-validate-binary-search-tree) 🟡
 - [100. Same Tree](0100-same-tree) 🟢
 - [102. Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal) 🟡
 - [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
 - [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
+- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
 - [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
 - [230. Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst) 🟡
 - [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
@@ -127,11 +130,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Depth-First Search</b> (8)</summary>
+<summary><b>Depth-First Search</b> (9)</summary>
 
 - [98. Validate Binary Search Tree](0098-validate-binary-search-tree) 🟡
 - [100. Same Tree](0100-same-tree) 🟢
 - [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
+- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
 - [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
 - [230. Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst) 🟡
 - [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
@@ -230,6 +234,14 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Dynamic Programming</b> (3)</summary>
+
+- [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
+- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
+- [338. Counting Bits](0338-counting-bits) 🟢
+
+</details>
+<details>
 <summary><b>Recursion</b> (3)</summary>
 
 - [21. Merge Two Sorted Lists](0021-merge-two-sorted-lists) 🟢
@@ -250,13 +262,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 - [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
 - [236. Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree) 🟡
-
-</details>
-<details>
-<summary><b>Dynamic Programming</b> (2)</summary>
-
-- [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
-- [338. Counting Bits](0338-counting-bits) 🟢
 
 </details>
 <details>
@@ -310,6 +315,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Counting</b> (1)</summary>
 
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+
+</details>
+<details>
+<summary><b>DP on Trees</b> (1)</summary>
+
+- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
 
 </details>
 <details>
