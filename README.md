@@ -8,7 +8,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **40** | 17 | 20 | 2 |
+| **41** | 17 | 21 | 2 |
 
 ## Problems
 
@@ -16,6 +16,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | ---: | --- | --- | --- | --- | --- |
 | 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | 🟡 Medium | `Tree` `Depth-First Search` `Binary Search Tree` `Binary Tree` | [C++](0098-validate-binary-search-tree/0098-validate-binary-search-tree.cpp) | 2026-12-11 |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | 🟡 Medium | `Tree` `Breadth-First Search` `Binary Tree` | [C++](0102-binary-tree-level-order-traversal/0102-binary-tree-level-order-traversal.cpp) | 2026-12-11 |
+| 105 | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | 🟡 Medium | `Array` `Hash Table` `Divide and Conquer` `Tree` `Binary Tree` | [C++](0105-construct-binary-tree-from-preorder-and-inorder-traversal/0105-construct-binary-tree-from-preorder-and-inorder-traversal.cpp) | 2026-12-11 |
 | 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | 🟡 Medium | `Tree` `Depth-First Search` `Binary Search Tree` `Binary Tree` | [C++](0230-kth-smallest-element-in-a-bst/0230-kth-smallest-element-in-a-bst.cpp) | 2026-12-11 |
 | 235 | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | 🟡 Medium | `Tree` `Depth-First Search` `Binary Search Tree` `Binary Tree` `Binary Lifting` `Lowest Common Ancestor` | [C++](0235-lowest-common-ancestor-of-a-binary-search-tree/0235-lowest-common-ancestor-of-a-binary-search-tree.cpp) | 2026-12-11 |
 | 236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | 🟡 Medium | `Tree` `Depth-First Search` `Binary Tree` `Binary Lifting` `Lowest Common Ancestor` | [C++](0236-lowest-common-ancestor-of-a-binary-tree/0236-lowest-common-ancestor-of-a-binary-tree.cpp) | 2026-12-11 |
@@ -58,7 +59,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 ## By topic
 
 <details>
-<summary><b>Array</b> (14)</summary>
+<summary><b>Array</b> (15)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
@@ -67,6 +68,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [49. Group Anagrams](0049-group-anagrams) 🟡
 - [54. Spiral Matrix](0054-spiral-matrix) 🟡
 - [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
+- [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
 - [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
 - [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
 - [153. Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array) 🟡
@@ -77,13 +79,14 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Hash Table</b> (12)</summary>
+<summary><b>Hash Table</b> (13)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
 - [49. Group Anagrams](0049-group-anagrams) 🟡
 - [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
 - [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
+- [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
 - [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
 - [141. Linked List Cycle](0141-linked-list-cycle) 🟢
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
@@ -94,12 +97,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Binary Tree</b> (9)</summary>
+<summary><b>Binary Tree</b> (10)</summary>
 
 - [98. Validate Binary Search Tree](0098-validate-binary-search-tree) 🟡
 - [100. Same Tree](0100-same-tree) 🟢
 - [102. Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal) 🟡
 - [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
+- [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
 - [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
 - [230. Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst) 🟡
 - [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
@@ -108,12 +112,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Tree</b> (9)</summary>
+<summary><b>Tree</b> (10)</summary>
 
 - [98. Validate Binary Search Tree](0098-validate-binary-search-tree) 🟡
 - [100. Same Tree](0100-same-tree) 🟢
 - [102. Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal) 🟡
 - [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
+- [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
 - [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
 - [230. Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst) 🟡
 - [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
@@ -190,21 +195,22 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Divide and Conquer</b> (5)</summary>
+
+- [23. Merge k Sorted Lists](0023-merge-k-sorted-lists) 🔴
+- [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
+- [190. Reverse Bits](0190-reverse-bits) 🟢
+- [191. Number of 1 Bits](0191-number-of-1-bits) 🟢
+- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+
+</details>
+<details>
 <summary><b>Breadth-First Search</b> (4)</summary>
 
 - [100. Same Tree](0100-same-tree) 🟢
 - [102. Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal) 🟡
 - [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
 - [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
-
-</details>
-<details>
-<summary><b>Divide and Conquer</b> (4)</summary>
-
-- [23. Merge k Sorted Lists](0023-merge-k-sorted-lists) 🔴
-- [190. Reverse Bits](0190-reverse-bits) 🟢
-- [191. Number of 1 Bits](0191-number-of-1-bits) 🟢
-- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
 
 </details>
 <details>
