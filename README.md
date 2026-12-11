@@ -8,12 +8,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **38** | 17 | 18 | 2 |
+| **39** | 17 | 19 | 2 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
+| 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | 🟡 Medium | `Tree` `Depth-First Search` `Binary Search Tree` `Binary Tree` | [C++](0098-validate-binary-search-tree/0098-validate-binary-search-tree.cpp) | 2026-12-11 |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | 🟡 Medium | `Tree` `Breadth-First Search` `Binary Tree` | [C++](0102-binary-tree-level-order-traversal/0102-binary-tree-level-order-traversal.cpp) | 2026-12-11 |
 | 235 | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | 🟡 Medium | `Tree` `Depth-First Search` `Binary Search Tree` `Binary Tree` `Binary Lifting` `Lowest Common Ancestor` | [C++](0235-lowest-common-ancestor-of-a-binary-search-tree/0235-lowest-common-ancestor-of-a-binary-search-tree.cpp) | 2026-12-11 |
 | 236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | 🟡 Medium | `Tree` `Depth-First Search` `Binary Tree` `Binary Lifting` `Lowest Common Ancestor` | [C++](0236-lowest-common-ancestor-of-a-binary-tree/0236-lowest-common-ancestor-of-a-binary-tree.cpp) | 2026-12-11 |
@@ -92,10 +93,36 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Binary Tree</b> (7)</summary>
+<summary><b>Binary Tree</b> (8)</summary>
 
+- [98. Validate Binary Search Tree](0098-validate-binary-search-tree) 🟡
 - [100. Same Tree](0100-same-tree) 🟢
 - [102. Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal) 🟡
+- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
+- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
+- [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
+- [236. Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree) 🟡
+- [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
+
+</details>
+<details>
+<summary><b>Tree</b> (8)</summary>
+
+- [98. Validate Binary Search Tree](0098-validate-binary-search-tree) 🟡
+- [100. Same Tree](0100-same-tree) 🟢
+- [102. Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal) 🟡
+- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
+- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
+- [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
+- [236. Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree) 🟡
+- [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
+
+</details>
+<details>
+<summary><b>Depth-First Search</b> (7)</summary>
+
+- [98. Validate Binary Search Tree](0098-validate-binary-search-tree) 🟡
+- [100. Same Tree](0100-same-tree) 🟢
 - [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
 - [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
 - [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
@@ -113,29 +140,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [125. Valid Palindrome](0125-valid-palindrome) 🟢
 - [242. Valid Anagram](0242-valid-anagram) 🟢
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
-
-</details>
-<details>
-<summary><b>Tree</b> (7)</summary>
-
-- [100. Same Tree](0100-same-tree) 🟢
-- [102. Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal) 🟡
-- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
-- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
-- [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
-- [236. Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree) 🟡
-- [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
-
-</details>
-<details>
-<summary><b>Depth-First Search</b> (6)</summary>
-
-- [100. Same Tree](0100-same-tree) 🟢
-- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
-- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
-- [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
-- [236. Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree) 🟡
-- [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
 
 </details>
 <details>
@@ -231,6 +235,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Binary Search Tree</b> (2)</summary>
+
+- [98. Validate Binary Search Tree](0098-validate-binary-search-tree) 🟡
+- [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
+
+</details>
+<details>
 <summary><b>Dynamic Programming</b> (2)</summary>
 
 - [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
@@ -270,12 +281,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 - [20. Valid Parentheses](0020-valid-parentheses) 🟢
 - [143. Reorder List](0143-reorder-list) 🟡
-
-</details>
-<details>
-<summary><b>Binary Search Tree</b> (1)</summary>
-
-- [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
 
 </details>
 <details>
