@@ -8,7 +8,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **43** | 17 | 21 | 4 |
+| **44** | 17 | 21 | 5 |
 
 ## Problems
 
@@ -21,6 +21,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | 🟡 Medium | `Tree` `Depth-First Search` `Binary Search Tree` `Binary Tree` | [C++](0230-kth-smallest-element-in-a-bst/0230-kth-smallest-element-in-a-bst.cpp) | 2026-12-11 |
 | 235 | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | 🟡 Medium | `Tree` `Depth-First Search` `Binary Search Tree` `Binary Tree` `Binary Lifting` `Lowest Common Ancestor` | [C++](0235-lowest-common-ancestor-of-a-binary-search-tree/0235-lowest-common-ancestor-of-a-binary-search-tree.cpp) | 2026-12-11 |
 | 236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | 🟡 Medium | `Tree` `Depth-First Search` `Binary Tree` `Binary Lifting` `Lowest Common Ancestor` | [C++](0236-lowest-common-ancestor-of-a-binary-tree/0236-lowest-common-ancestor-of-a-binary-tree.cpp) | 2026-12-11 |
+| 295 | [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | 🔴 Hard | `Two Pointers` `Design` `Sorting` `Heap (Priority Queue)` `Data Stream` | [C++](0295-find-median-from-data-stream/0295-find-median-from-data-stream.cpp) | 2026-12-11 |
 | 297 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | 🔴 Hard | `String` `Tree` `Depth-First Search` `Breadth-First Search` `Design` `Binary Tree` | [C++](0297-serialize-and-deserialize-binary-tree/0297-serialize-and-deserialize-binary-tree.cpp) | 2026-12-11 |
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | 🟡 Medium | `Linked List` `Two Pointers` | [C++](0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.cpp) | 2026-12-10 |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | 🟢 Easy | `Linked List` `Recursion` | [C++](0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.cpp) | 2026-12-10 |
@@ -161,6 +162,30 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Sorting</b> (7)</summary>
+
+- [15. 3Sum](0015-3sum) 🟡
+- [49. Group Anagrams](0049-group-anagrams) 🟡
+- [217. Contains Duplicate](0217-contains-duplicate) 🟢
+- [242. Valid Anagram](0242-valid-anagram) 🟢
+- [268. Missing Number](0268-missing-number) 🟢
+- [295. Find Median from Data Stream](0295-find-median-from-data-stream) 🔴
+- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+
+</details>
+<details>
+<summary><b>Two Pointers</b> (7)</summary>
+
+- [11. Container With Most Water](0011-container-with-most-water) 🟡
+- [15. 3Sum](0015-3sum) 🟡
+- [19. Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list) 🟡
+- [125. Valid Palindrome](0125-valid-palindrome) 🟢
+- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
+- [143. Reorder List](0143-reorder-list) 🟡
+- [295. Find Median from Data Stream](0295-find-median-from-data-stream) 🔴
+
+</details>
+<details>
 <summary><b>Linked List</b> (6)</summary>
 
 - [19. Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list) 🟡
@@ -169,28 +194,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [141. Linked List Cycle](0141-linked-list-cycle) 🟢
 - [143. Reorder List](0143-reorder-list) 🟡
 - [206. Reverse Linked List](0206-reverse-linked-list) 🟢
-
-</details>
-<details>
-<summary><b>Sorting</b> (6)</summary>
-
-- [15. 3Sum](0015-3sum) 🟡
-- [49. Group Anagrams](0049-group-anagrams) 🟡
-- [217. Contains Duplicate](0217-contains-duplicate) 🟢
-- [242. Valid Anagram](0242-valid-anagram) 🟢
-- [268. Missing Number](0268-missing-number) 🟢
-- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
-
-</details>
-<details>
-<summary><b>Two Pointers</b> (6)</summary>
-
-- [11. Container With Most Water](0011-container-with-most-water) 🟡
-- [15. 3Sum](0015-3sum) 🟡
-- [19. Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list) 🟡
-- [125. Valid Palindrome](0125-valid-palindrome) 🟢
-- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
-- [143. Reorder List](0143-reorder-list) 🟡
 
 </details>
 <details>
@@ -248,6 +251,14 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Heap (Priority Queue)</b> (3)</summary>
+
+- [23. Merge k Sorted Lists](0023-merge-k-sorted-lists) 🔴
+- [295. Find Median from Data Stream](0295-find-median-from-data-stream) 🔴
+- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+
+</details>
+<details>
 <summary><b>Recursion</b> (3)</summary>
 
 - [21. Merge Two Sorted Lists](0021-merge-two-sorted-lists) 🟢
@@ -271,10 +282,10 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Heap (Priority Queue)</b> (2)</summary>
+<summary><b>Design</b> (2)</summary>
 
-- [23. Merge k Sorted Lists](0023-merge-k-sorted-lists) 🔴
-- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+- [295. Find Median from Data Stream](0295-find-median-from-data-stream) 🔴
+- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
 
 </details>
 <details>
@@ -324,9 +335,9 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Design</b> (1)</summary>
+<summary><b>Data Stream</b> (1)</summary>
 
-- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
+- [295. Find Median from Data Stream](0295-find-median-from-data-stream) 🔴
 
 </details>
 <details>
