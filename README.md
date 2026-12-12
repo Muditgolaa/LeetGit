@@ -8,7 +8,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **48** | 17 | 25 | 5 |
+| **49** | 17 | 26 | 5 |
 
 ## Problems
 
@@ -18,6 +18,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | 🟡 Medium | `Array` `Divide and Conquer` `Dynamic Programming` | [C++](0053-maximum-subarray/0053-maximum-subarray.cpp) | 2026-12-12 |
 | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | 🟡 Medium | `Array` `Dynamic Programming` `Greedy` | [C++](0055-jump-game/0055-jump-game.cpp) | 2026-12-12 |
 | 79 | [Word Search](https://leetcode.com/problems/word-search/) | 🟡 Medium | `Array` `String` `Backtracking` `Depth-First Search` `Matrix` | [C++](0079-word-search/0079-word-search.cpp) | 2026-12-12 |
+| 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | 🟡 Medium | `Array` `Depth-First Search` `Breadth-First Search` `Union-Find` `Matrix` | [C++](0200-number-of-islands/0200-number-of-islands.cpp) | 2026-12-12 |
 | 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | 🟡 Medium | `Tree` `Depth-First Search` `Binary Search Tree` `Binary Tree` | [C++](0098-validate-binary-search-tree/0098-validate-binary-search-tree.cpp) | 2026-12-11 |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | 🟡 Medium | `Tree` `Breadth-First Search` `Binary Tree` | [C++](0102-binary-tree-level-order-traversal/0102-binary-tree-level-order-traversal.cpp) | 2026-12-11 |
 | 105 | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | 🟡 Medium | `Array` `Hash Table` `Divide and Conquer` `Tree` `Binary Tree` | [C++](0105-construct-binary-tree-from-preorder-and-inorder-traversal/0105-construct-binary-tree-from-preorder-and-inorder-traversal.cpp) | 2026-12-11 |
@@ -66,7 +67,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 ## By topic
 
 <details>
-<summary><b>Array</b> (19)</summary>
+<summary><b>Array</b> (20)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
@@ -83,6 +84,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
 - [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
 - [153. Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array) 🟡
+- [200. Number of Islands](0200-number-of-islands) 🟡
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
 - [238. Product of Array Except Self](0238-product-of-array-except-self) 🟡
 - [268. Missing Number](0268-missing-number) 🟢
@@ -125,14 +127,14 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Tree</b> (12)</summary>
+<summary><b>Depth-First Search</b> (12)</summary>
 
+- [79. Word Search](0079-word-search) 🟡
 - [98. Validate Binary Search Tree](0098-validate-binary-search-tree) 🟡
 - [100. Same Tree](0100-same-tree) 🟢
-- [102. Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal) 🟡
 - [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
-- [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
 - [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
+- [200. Number of Islands](0200-number-of-islands) 🟡
 - [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
 - [230. Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst) 🟡
 - [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
@@ -142,12 +144,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Depth-First Search</b> (11)</summary>
+<summary><b>Tree</b> (12)</summary>
 
-- [79. Word Search](0079-word-search) 🟡
 - [98. Validate Binary Search Tree](0098-validate-binary-search-tree) 🟡
 - [100. Same Tree](0100-same-tree) 🟢
+- [102. Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal) 🟡
 - [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
+- [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
 - [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
 - [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
 - [230. Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst) 🟡
@@ -196,6 +199,17 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Breadth-First Search</b> (6)</summary>
+
+- [100. Same Tree](0100-same-tree) 🟢
+- [102. Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal) 🟡
+- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
+- [200. Number of Islands](0200-number-of-islands) 🟡
+- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
+- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
+
+</details>
+<details>
 <summary><b>Divide and Conquer</b> (6)</summary>
 
 - [23. Merge k Sorted Lists](0023-merge-k-sorted-lists) 🔴
@@ -228,16 +242,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Breadth-First Search</b> (5)</summary>
-
-- [100. Same Tree](0100-same-tree) 🟢
-- [102. Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal) 🟡
-- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
-- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
-- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
-
-</details>
-<details>
 <summary><b>Dynamic Programming</b> (5)</summary>
 
 - [53. Maximum Subarray](0053-maximum-subarray) 🟡
@@ -245,6 +249,15 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
 - [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
 - [338. Counting Bits](0338-counting-bits) 🟢
+
+</details>
+<details>
+<summary><b>Matrix</b> (4)</summary>
+
+- [54. Spiral Matrix](0054-spiral-matrix) 🟡
+- [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
+- [79. Word Search](0079-word-search) 🟡
+- [200. Number of Islands](0200-number-of-islands) 🟡
 
 </details>
 <details>
@@ -269,14 +282,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [23. Merge k Sorted Lists](0023-merge-k-sorted-lists) 🔴
 - [295. Find Median from Data Stream](0295-find-median-from-data-stream) 🔴
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
-
-</details>
-<details>
-<summary><b>Matrix</b> (3)</summary>
-
-- [54. Spiral Matrix](0054-spiral-matrix) 🟡
-- [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
-- [79. Word Search](0079-word-search) 🟡
 
 </details>
 <details>
@@ -342,6 +347,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 - [20. Valid Parentheses](0020-valid-parentheses) 🟢
 - [143. Reorder List](0143-reorder-list) 🟡
+
+</details>
+<details>
+<summary><b>Union-Find</b> (2)</summary>
+
+- [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
+- [200. Number of Islands](0200-number-of-islands) 🟡
 
 </details>
 <details>
@@ -420,12 +432,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Tournament Sort</b> (1)</summary>
 
 - [23. Merge k Sorted Lists](0023-merge-k-sorted-lists) 🔴
-
-</details>
-<details>
-<summary><b>Union-Find</b> (1)</summary>
-
-- [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
 
 </details>
 
