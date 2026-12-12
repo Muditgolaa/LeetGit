@@ -8,13 +8,14 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **46** | 17 | 23 | 5 |
+| **47** | 17 | 24 | 5 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
 | 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | 🟡 Medium | `Array` `Backtracking` | [C++](0039-combination-sum/0039-combination-sum.cpp) | 2026-12-12 |
+| 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | 🟡 Medium | `Array` `Divide and Conquer` `Dynamic Programming` | [C++](0053-maximum-subarray/0053-maximum-subarray.cpp) | 2026-12-12 |
 | 79 | [Word Search](https://leetcode.com/problems/word-search/) | 🟡 Medium | `Array` `String` `Backtracking` `Depth-First Search` `Matrix` | [C++](0079-word-search/0079-word-search.cpp) | 2026-12-12 |
 | 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | 🟡 Medium | `Tree` `Depth-First Search` `Binary Search Tree` `Binary Tree` | [C++](0098-validate-binary-search-tree/0098-validate-binary-search-tree.cpp) | 2026-12-11 |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | 🟡 Medium | `Tree` `Breadth-First Search` `Binary Tree` | [C++](0102-binary-tree-level-order-traversal/0102-binary-tree-level-order-traversal.cpp) | 2026-12-11 |
@@ -64,7 +65,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 ## By topic
 
 <details>
-<summary><b>Array</b> (17)</summary>
+<summary><b>Array</b> (18)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
@@ -72,6 +73,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [33. Search in Rotated Sorted Array](0033-search-in-rotated-sorted-array) 🟡
 - [39. Combination Sum](0039-combination-sum) 🟡
 - [49. Group Anagrams](0049-group-anagrams) 🟡
+- [53. Maximum Subarray](0053-maximum-subarray) 🟡
 - [54. Spiral Matrix](0054-spiral-matrix) 🟡
 - [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
 - [79. Word Search](0079-word-search) 🟡
@@ -192,6 +194,17 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Divide and Conquer</b> (6)</summary>
+
+- [23. Merge k Sorted Lists](0023-merge-k-sorted-lists) 🔴
+- [53. Maximum Subarray](0053-maximum-subarray) 🟡
+- [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
+- [190. Reverse Bits](0190-reverse-bits) 🟢
+- [191. Number of 1 Bits](0191-number-of-1-bits) 🟢
+- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+
+</details>
+<details>
 <summary><b>Linked List</b> (6)</summary>
 
 - [19. Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list) 🟡
@@ -223,13 +236,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Divide and Conquer</b> (5)</summary>
+<summary><b>Dynamic Programming</b> (4)</summary>
 
-- [23. Merge k Sorted Lists](0023-merge-k-sorted-lists) 🔴
-- [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
-- [190. Reverse Bits](0190-reverse-bits) 🟢
-- [191. Number of 1 Bits](0191-number-of-1-bits) 🟢
-- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+- [53. Maximum Subarray](0053-maximum-subarray) 🟡
+- [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
+- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
+- [338. Counting Bits](0338-counting-bits) 🟢
 
 </details>
 <details>
@@ -246,14 +258,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [98. Validate Binary Search Tree](0098-validate-binary-search-tree) 🟡
 - [230. Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst) 🟡
 - [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
-
-</details>
-<details>
-<summary><b>Dynamic Programming</b> (3)</summary>
-
-- [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
-- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
-- [338. Counting Bits](0338-counting-bits) 🟢
 
 </details>
 <details>
