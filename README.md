@@ -8,7 +8,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **49** | 17 | 26 | 5 |
+| **50** | 17 | 27 | 5 |
 
 ## Problems
 
@@ -18,6 +18,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | 🟡 Medium | `Array` `Divide and Conquer` `Dynamic Programming` | [C++](0053-maximum-subarray/0053-maximum-subarray.cpp) | 2026-12-12 |
 | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | 🟡 Medium | `Array` `Dynamic Programming` `Greedy` | [C++](0055-jump-game/0055-jump-game.cpp) | 2026-12-12 |
 | 79 | [Word Search](https://leetcode.com/problems/word-search/) | 🟡 Medium | `Array` `String` `Backtracking` `Depth-First Search` `Matrix` | [C++](0079-word-search/0079-word-search.cpp) | 2026-12-12 |
+| 133 | [Clone Graph](https://leetcode.com/problems/clone-graph/) | 🟡 Medium | `Hash Table` `Depth-First Search` `Breadth-First Search` `Graph Theory` | [C++](0133-clone-graph/0133-clone-graph.cpp) | 2026-12-12 |
 | 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | 🟡 Medium | `Array` `Depth-First Search` `Breadth-First Search` `Union-Find` `Matrix` | [C++](0200-number-of-islands/0200-number-of-islands.cpp) | 2026-12-12 |
 | 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | 🟡 Medium | `Tree` `Depth-First Search` `Binary Search Tree` `Binary Tree` | [C++](0098-validate-binary-search-tree/0098-validate-binary-search-tree.cpp) | 2026-12-11 |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | 🟡 Medium | `Tree` `Breadth-First Search` `Binary Tree` | [C++](0102-binary-tree-level-order-traversal/0102-binary-tree-level-order-traversal.cpp) | 2026-12-11 |
@@ -92,7 +93,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Hash Table</b> (13)</summary>
+<summary><b>Hash Table</b> (14)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
@@ -101,12 +102,31 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
 - [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
 - [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
+- [133. Clone Graph](0133-clone-graph) 🟡
 - [141. Linked List Cycle](0141-linked-list-cycle) 🟢
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
 - [242. Valid Anagram](0242-valid-anagram) 🟢
 - [268. Missing Number](0268-missing-number) 🟢
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
+
+</details>
+<details>
+<summary><b>Depth-First Search</b> (13)</summary>
+
+- [79. Word Search](0079-word-search) 🟡
+- [98. Validate Binary Search Tree](0098-validate-binary-search-tree) 🟡
+- [100. Same Tree](0100-same-tree) 🟢
+- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
+- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
+- [133. Clone Graph](0133-clone-graph) 🟡
+- [200. Number of Islands](0200-number-of-islands) 🟡
+- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
+- [230. Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst) 🟡
+- [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
+- [236. Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree) 🟡
+- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
+- [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
 
 </details>
 <details>
@@ -118,23 +138,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
 - [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
 - [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
-- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
-- [230. Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst) 🟡
-- [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
-- [236. Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree) 🟡
-- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
-- [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
-
-</details>
-<details>
-<summary><b>Depth-First Search</b> (12)</summary>
-
-- [79. Word Search](0079-word-search) 🟡
-- [98. Validate Binary Search Tree](0098-validate-binary-search-tree) 🟡
-- [100. Same Tree](0100-same-tree) 🟢
-- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
-- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
-- [200. Number of Islands](0200-number-of-islands) 🟡
 - [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
 - [230. Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst) 🟡
 - [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
@@ -175,6 +178,18 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Breadth-First Search</b> (7)</summary>
+
+- [100. Same Tree](0100-same-tree) 🟢
+- [102. Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal) 🟡
+- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
+- [133. Clone Graph](0133-clone-graph) 🟡
+- [200. Number of Islands](0200-number-of-islands) 🟡
+- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
+- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
+
+</details>
+<details>
 <summary><b>Sorting</b> (7)</summary>
 
 - [15. 3Sum](0015-3sum) 🟡
@@ -196,17 +211,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [141. Linked List Cycle](0141-linked-list-cycle) 🟢
 - [143. Reorder List](0143-reorder-list) 🟡
 - [295. Find Median from Data Stream](0295-find-median-from-data-stream) 🔴
-
-</details>
-<details>
-<summary><b>Breadth-First Search</b> (6)</summary>
-
-- [100. Same Tree](0100-same-tree) 🟢
-- [102. Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal) 🟡
-- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
-- [200. Number of Islands](0200-number-of-islands) 🟡
-- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
-- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
 
 </details>
 <details>
@@ -390,6 +394,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Floyd's Cycle Finding Algorithm</b> (1)</summary>
 
 - [141. Linked List Cycle](0141-linked-list-cycle) 🟢
+
+</details>
+<details>
+<summary><b>Graph Theory</b> (1)</summary>
+
+- [133. Clone Graph](0133-clone-graph) 🟡
 
 </details>
 <details>
