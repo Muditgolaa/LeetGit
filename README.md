@@ -8,12 +8,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **44** | 17 | 21 | 5 |
+| **45** | 17 | 22 | 5 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
+| 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | 🟡 Medium | `Array` `Backtracking` | [C++](0039-combination-sum/0039-combination-sum.cpp) | 2026-12-12 |
 | 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | 🟡 Medium | `Tree` `Depth-First Search` `Binary Search Tree` `Binary Tree` | [C++](0098-validate-binary-search-tree/0098-validate-binary-search-tree.cpp) | 2026-12-11 |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | 🟡 Medium | `Tree` `Breadth-First Search` `Binary Tree` | [C++](0102-binary-tree-level-order-traversal/0102-binary-tree-level-order-traversal.cpp) | 2026-12-11 |
 | 105 | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | 🟡 Medium | `Array` `Hash Table` `Divide and Conquer` `Tree` `Binary Tree` | [C++](0105-construct-binary-tree-from-preorder-and-inorder-traversal/0105-construct-binary-tree-from-preorder-and-inorder-traversal.cpp) | 2026-12-11 |
@@ -62,12 +63,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 ## By topic
 
 <details>
-<summary><b>Array</b> (15)</summary>
+<summary><b>Array</b> (16)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
 - [15. 3Sum](0015-3sum) 🟡
 - [33. Search in Rotated Sorted Array](0033-search-in-rotated-sorted-array) 🟡
+- [39. Combination Sum](0039-combination-sum) 🟡
 - [49. Group Anagrams](0049-group-anagrams) 🟡
 - [54. Spiral Matrix](0054-spiral-matrix) 🟡
 - [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
@@ -314,6 +316,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 - [20. Valid Parentheses](0020-valid-parentheses) 🟢
 - [143. Reorder List](0143-reorder-list) 🟡
+
+</details>
+<details>
+<summary><b>Backtracking</b> (1)</summary>
+
+- [39. Combination Sum](0039-combination-sum) 🟡
 
 </details>
 <details>
