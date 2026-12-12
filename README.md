@@ -8,7 +8,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **47** | 17 | 24 | 5 |
+| **48** | 17 | 25 | 5 |
 
 ## Problems
 
@@ -16,6 +16,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | ---: | --- | --- | --- | --- | --- |
 | 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | 🟡 Medium | `Array` `Backtracking` | [C++](0039-combination-sum/0039-combination-sum.cpp) | 2026-12-12 |
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | 🟡 Medium | `Array` `Divide and Conquer` `Dynamic Programming` | [C++](0053-maximum-subarray/0053-maximum-subarray.cpp) | 2026-12-12 |
+| 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | 🟡 Medium | `Array` `Dynamic Programming` `Greedy` | [C++](0055-jump-game/0055-jump-game.cpp) | 2026-12-12 |
 | 79 | [Word Search](https://leetcode.com/problems/word-search/) | 🟡 Medium | `Array` `String` `Backtracking` `Depth-First Search` `Matrix` | [C++](0079-word-search/0079-word-search.cpp) | 2026-12-12 |
 | 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | 🟡 Medium | `Tree` `Depth-First Search` `Binary Search Tree` `Binary Tree` | [C++](0098-validate-binary-search-tree/0098-validate-binary-search-tree.cpp) | 2026-12-11 |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | 🟡 Medium | `Tree` `Breadth-First Search` `Binary Tree` | [C++](0102-binary-tree-level-order-traversal/0102-binary-tree-level-order-traversal.cpp) | 2026-12-11 |
@@ -65,7 +66,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 ## By topic
 
 <details>
-<summary><b>Array</b> (18)</summary>
+<summary><b>Array</b> (19)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
@@ -75,6 +76,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [49. Group Anagrams](0049-group-anagrams) 🟡
 - [53. Maximum Subarray](0053-maximum-subarray) 🟡
 - [54. Spiral Matrix](0054-spiral-matrix) 🟡
+- [55. Jump Game](0055-jump-game) 🟡
 - [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
 - [79. Word Search](0079-word-search) 🟡
 - [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
@@ -236,9 +238,10 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Dynamic Programming</b> (4)</summary>
+<summary><b>Dynamic Programming</b> (5)</summary>
 
 - [53. Maximum Subarray](0053-maximum-subarray) 🟡
+- [55. Jump Game](0055-jump-game) 🟡
 - [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
 - [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
 - [338. Counting Bits](0338-counting-bits) 🟢
@@ -314,6 +317,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Greedy</b> (2)</summary>
+
+- [11. Container With Most Water](0011-container-with-most-water) 🟡
+- [55. Jump Game](0055-jump-game) 🟡
+
+</details>
+<details>
 <summary><b>Lowest Common Ancestor</b> (2)</summary>
 
 - [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
@@ -368,12 +378,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Floyd's Cycle Finding Algorithm</b> (1)</summary>
 
 - [141. Linked List Cycle](0141-linked-list-cycle) 🟢
-
-</details>
-<details>
-<summary><b>Greedy</b> (1)</summary>
-
-- [11. Container With Most Water](0011-container-with-most-water) 🟡
 
 </details>
 <details>
