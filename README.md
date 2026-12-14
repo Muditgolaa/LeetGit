@@ -8,12 +8,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **54** | 18 | 30 | 5 |
+| **55** | 18 | 31 | 5 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
+| 5 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | 🟡 Medium | `Two Pointers` `String` `Dynamic Programming` `Manacher` | [C++](0005-longest-palindromic-substring/0005-longest-palindromic-substring.cpp) | 2026-12-14 |
 | 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | 🟢 Easy | `Math` `Dynamic Programming` `Memoization` | [C++](0070-climbing-stairs/0070-climbing-stairs.cpp) | 2026-12-14 |
 | 198 | [House Robber](https://leetcode.com/problems/house-robber/) | 🟡 Medium | `Array` `Dynamic Programming` | [C++](0198-house-robber/0198-house-robber.cpp) | 2026-12-14 |
 | 213 | [House Robber II](https://leetcode.com/problems/house-robber-ii/) | 🟡 Medium | `Array` `Dynamic Programming` | [C++](0213-house-robber-ii/0213-house-robber-ii.cpp) | 2026-12-14 |
@@ -171,9 +172,10 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>String</b> (9)</summary>
+<summary><b>String</b> (10)</summary>
 
 - [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
+- [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
 - [20. Valid Parentheses](0020-valid-parentheses) 🟢
 - [49. Group Anagrams](0049-group-anagrams) 🟡
 - [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
@@ -182,6 +184,20 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [242. Valid Anagram](0242-valid-anagram) 🟢
 - [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
+
+</details>
+<details>
+<summary><b>Dynamic Programming</b> (9)</summary>
+
+- [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
+- [53. Maximum Subarray](0053-maximum-subarray) 🟡
+- [55. Jump Game](0055-jump-game) 🟡
+- [70. Climbing Stairs](0070-climbing-stairs) 🟢
+- [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
+- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
+- [198. House Robber](0198-house-robber) 🟡
+- [213. House Robber II](0213-house-robber-ii) 🟡
+- [338. Counting Bits](0338-counting-bits) 🟢
 
 </details>
 <details>
@@ -198,16 +214,16 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Dynamic Programming</b> (8)</summary>
+<summary><b>Two Pointers</b> (8)</summary>
 
-- [53. Maximum Subarray](0053-maximum-subarray) 🟡
-- [55. Jump Game](0055-jump-game) 🟡
-- [70. Climbing Stairs](0070-climbing-stairs) 🟢
-- [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
-- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
-- [198. House Robber](0198-house-robber) 🟡
-- [213. House Robber II](0213-house-robber-ii) 🟡
-- [338. Counting Bits](0338-counting-bits) 🟢
+- [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
+- [11. Container With Most Water](0011-container-with-most-water) 🟡
+- [15. 3Sum](0015-3sum) 🟡
+- [19. Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list) 🟡
+- [125. Valid Palindrome](0125-valid-palindrome) 🟢
+- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
+- [143. Reorder List](0143-reorder-list) 🟡
+- [295. Find Median from Data Stream](0295-find-median-from-data-stream) 🔴
 
 </details>
 <details>
@@ -220,18 +236,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [268. Missing Number](0268-missing-number) 🟢
 - [295. Find Median from Data Stream](0295-find-median-from-data-stream) 🔴
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
-
-</details>
-<details>
-<summary><b>Two Pointers</b> (7)</summary>
-
-- [11. Container With Most Water](0011-container-with-most-water) 🟡
-- [15. 3Sum](0015-3sum) 🟡
-- [19. Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list) 🟡
-- [125. Valid Palindrome](0125-valid-palindrome) 🟢
-- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
-- [143. Reorder List](0143-reorder-list) 🟡
-- [295. Find Median from Data Stream](0295-find-median-from-data-stream) 🔴
 
 </details>
 <details>
@@ -425,6 +429,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Hash Function</b> (1)</summary>
 
 - [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
+
+</details>
+<details>
+<summary><b>Manacher</b> (1)</summary>
+
+- [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
 
 </details>
 <details>
