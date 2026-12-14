@@ -12,20 +12,25 @@ public:
         return dp[i][j] = 0;
     }
 
+    void expand(string& s,int l,int r,int& sp,int& maxLen){
+        int n = s.size();
+        while(l >= 0 && r < n && s[l] == s[r]){
+            if(r-l+1 > maxLen){
+                sp = l;
+                maxLen = r-l+1;
+            }
+            l--;
+            r++;
+        }
+    }
+
     string longestPalindrome(string s) {
         int sp = 0;
         int maxLen = INT_MIN;
         int n = s.size();
-        memset(dp, -1, sizeof(dp));
         for(int i=0;i<n;i++){
-            for(int j=i;j<n;j++){
-                if(solve(s,i,j) == true){
-                    if(j-i+1 > maxLen) {
-                        maxLen = j-i+1;
-                        sp = i;
-                    }
-                }
-            }
+            expand(s,i,i,sp,maxLen);
+            expand(s,i,i+1,sp,maxLen);
         }
         return s.substr(sp,maxLen);
     }
