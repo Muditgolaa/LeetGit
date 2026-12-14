@@ -8,12 +8,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **51** | 17 | 28 | 5 |
+| **52** | 18 | 28 | 5 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
+| 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | 🟢 Easy | `Math` `Dynamic Programming` `Memoization` | [C++](0070-climbing-stairs/0070-climbing-stairs.cpp) | 2026-12-14 |
 | 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | 🟡 Medium | `Array` `Backtracking` | [C++](0039-combination-sum/0039-combination-sum.cpp) | 2026-12-12 |
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | 🟡 Medium | `Array` `Divide and Conquer` `Dynamic Programming` | [C++](0053-maximum-subarray/0053-maximum-subarray.cpp) | 2026-12-12 |
 | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | 🟡 Medium | `Array` `Dynamic Programming` `Greedy` | [C++](0055-jump-game/0055-jump-game.cpp) | 2026-12-12 |
@@ -228,6 +229,17 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Dynamic Programming</b> (6)</summary>
+
+- [53. Maximum Subarray](0053-maximum-subarray) 🟡
+- [55. Jump Game](0055-jump-game) 🟡
+- [70. Climbing Stairs](0070-climbing-stairs) 🟢
+- [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
+- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
+- [338. Counting Bits](0338-counting-bits) 🟢
+
+</details>
+<details>
 <summary><b>Linked List</b> (6)</summary>
 
 - [19. Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list) 🟡
@@ -246,16 +258,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [268. Missing Number](0268-missing-number) 🟢
 - [338. Counting Bits](0338-counting-bits) 🟢
 - [371. Sum of Two Integers](0371-sum-of-two-integers) 🟡
-
-</details>
-<details>
-<summary><b>Dynamic Programming</b> (5)</summary>
-
-- [53. Maximum Subarray](0053-maximum-subarray) 🟡
-- [55. Jump Game](0055-jump-game) 🟡
-- [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
-- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
-- [338. Counting Bits](0338-counting-bits) 🟢
 
 </details>
 <details>
@@ -289,6 +291,14 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [23. Merge k Sorted Lists](0023-merge-k-sorted-lists) 🔴
 - [295. Find Median from Data Stream](0295-find-median-from-data-stream) 🔴
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+
+</details>
+<details>
+<summary><b>Math</b> (3)</summary>
+
+- [70. Climbing Stairs](0070-climbing-stairs) 🟢
+- [268. Missing Number](0268-missing-number) 🟢
+- [371. Sum of Two Integers](0371-sum-of-two-integers) 🟡
 
 </details>
 <details>
@@ -347,13 +357,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 - [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
 - [236. Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree) 🟡
-
-</details>
-<details>
-<summary><b>Math</b> (2)</summary>
-
-- [268. Missing Number](0268-missing-number) 🟢
-- [371. Sum of Two Integers](0371-sum-of-two-integers) 🟡
 
 </details>
 <details>
@@ -416,6 +419,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Hash Function</b> (1)</summary>
 
 - [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
+
+</details>
+<details>
+<summary><b>Memoization</b> (1)</summary>
+
+- [70. Climbing Stairs](0070-climbing-stairs) 🟢
 
 </details>
 <details>
