@@ -8,7 +8,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **53** | 18 | 29 | 5 |
+| **54** | 18 | 30 | 5 |
 
 ## Problems
 
@@ -16,6 +16,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | ---: | --- | --- | --- | --- | --- |
 | 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | 🟢 Easy | `Math` `Dynamic Programming` `Memoization` | [C++](0070-climbing-stairs/0070-climbing-stairs.cpp) | 2026-12-14 |
 | 198 | [House Robber](https://leetcode.com/problems/house-robber/) | 🟡 Medium | `Array` `Dynamic Programming` | [C++](0198-house-robber/0198-house-robber.cpp) | 2026-12-14 |
+| 213 | [House Robber II](https://leetcode.com/problems/house-robber-ii/) | 🟡 Medium | `Array` `Dynamic Programming` | [C++](0213-house-robber-ii/0213-house-robber-ii.cpp) | 2026-12-14 |
 | 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | 🟡 Medium | `Array` `Backtracking` | [C++](0039-combination-sum/0039-combination-sum.cpp) | 2026-12-12 |
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | 🟡 Medium | `Array` `Divide and Conquer` `Dynamic Programming` | [C++](0053-maximum-subarray/0053-maximum-subarray.cpp) | 2026-12-12 |
 | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | 🟡 Medium | `Array` `Dynamic Programming` `Greedy` | [C++](0055-jump-game/0055-jump-game.cpp) | 2026-12-12 |
@@ -71,7 +72,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 ## By topic
 
 <details>
-<summary><b>Array</b> (21)</summary>
+<summary><b>Array</b> (22)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
@@ -90,6 +91,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [153. Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array) 🟡
 - [198. House Robber](0198-house-robber) 🟡
 - [200. Number of Islands](0200-number-of-islands) 🟡
+- [213. House Robber II](0213-house-robber-ii) 🟡
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
 - [238. Product of Array Except Self](0238-product-of-array-except-self) 🟡
 - [268. Missing Number](0268-missing-number) 🟢
@@ -196,7 +198,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Dynamic Programming</b> (7)</summary>
+<summary><b>Dynamic Programming</b> (8)</summary>
 
 - [53. Maximum Subarray](0053-maximum-subarray) 🟡
 - [55. Jump Game](0055-jump-game) 🟡
@@ -204,6 +206,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
 - [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
 - [198. House Robber](0198-house-robber) 🟡
+- [213. House Robber II](0213-house-robber-ii) 🟡
 - [338. Counting Bits](0338-counting-bits) 🟢
 
 </details>
