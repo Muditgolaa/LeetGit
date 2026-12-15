@@ -8,12 +8,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **55** | 18 | 31 | 5 |
+| **56** | 18 | 32 | 5 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
+| 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | 🟡 Medium | `Two Pointers` `String` `Dynamic Programming` | [C++](0647-palindromic-substrings/0647-palindromic-substrings.cpp) | 2026-12-15 |
 | 5 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | 🟡 Medium | `Two Pointers` `String` `Dynamic Programming` `Manacher` | [C++](0005-longest-palindromic-substring/0005-longest-palindromic-substring.cpp) | 2026-12-14 |
 | 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | 🟢 Easy | `Math` `Dynamic Programming` `Memoization` | [C++](0070-climbing-stairs/0070-climbing-stairs.cpp) | 2026-12-14 |
 | 198 | [House Robber](https://leetcode.com/problems/house-robber/) | 🟡 Medium | `Array` `Dynamic Programming` | [C++](0198-house-robber/0198-house-robber.cpp) | 2026-12-14 |
@@ -172,7 +173,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>String</b> (10)</summary>
+<summary><b>String</b> (11)</summary>
 
 - [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
 - [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
@@ -184,10 +185,11 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [242. Valid Anagram](0242-valid-anagram) 🟢
 - [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
+- [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
 
 </details>
 <details>
-<summary><b>Dynamic Programming</b> (9)</summary>
+<summary><b>Dynamic Programming</b> (10)</summary>
 
 - [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
 - [53. Maximum Subarray](0053-maximum-subarray) 🟡
@@ -198,6 +200,21 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [198. House Robber](0198-house-robber) 🟡
 - [213. House Robber II](0213-house-robber-ii) 🟡
 - [338. Counting Bits](0338-counting-bits) 🟢
+- [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
+
+</details>
+<details>
+<summary><b>Two Pointers</b> (9)</summary>
+
+- [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
+- [11. Container With Most Water](0011-container-with-most-water) 🟡
+- [15. 3Sum](0015-3sum) 🟡
+- [19. Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list) 🟡
+- [125. Valid Palindrome](0125-valid-palindrome) 🟢
+- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
+- [143. Reorder List](0143-reorder-list) 🟡
+- [295. Find Median from Data Stream](0295-find-median-from-data-stream) 🔴
+- [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
 
 </details>
 <details>
@@ -211,19 +228,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [207. Course Schedule](0207-course-schedule) 🟡
 - [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
 - [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
-
-</details>
-<details>
-<summary><b>Two Pointers</b> (8)</summary>
-
-- [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
-- [11. Container With Most Water](0011-container-with-most-water) 🟡
-- [15. 3Sum](0015-3sum) 🟡
-- [19. Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list) 🟡
-- [125. Valid Palindrome](0125-valid-palindrome) 🟢
-- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
-- [143. Reorder List](0143-reorder-list) 🟡
-- [295. Find Median from Data Stream](0295-find-median-from-data-stream) 🔴
 
 </details>
 <details>
