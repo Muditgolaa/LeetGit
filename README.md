@@ -8,12 +8,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **56** | 18 | 32 | 5 |
+| **57** | 18 | 33 | 5 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
+| 91 | [Decode Ways](https://leetcode.com/problems/decode-ways/) | 🟡 Medium | `String` `Dynamic Programming` | [C++](0091-decode-ways/0091-decode-ways.cpp) | 2026-12-18 |
 | 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | 🟡 Medium | `Two Pointers` `String` `Dynamic Programming` | [C++](0647-palindromic-substrings/0647-palindromic-substrings.cpp) | 2026-12-15 |
 | 5 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | 🟡 Medium | `Two Pointers` `String` `Dynamic Programming` `Manacher` | [C++](0005-longest-palindromic-substring/0005-longest-palindromic-substring.cpp) | 2026-12-14 |
 | 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | 🟢 Easy | `Math` `Dynamic Programming` `Memoization` | [C++](0070-climbing-stairs/0070-climbing-stairs.cpp) | 2026-12-14 |
@@ -156,6 +157,23 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>String</b> (12)</summary>
+
+- [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
+- [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
+- [20. Valid Parentheses](0020-valid-parentheses) 🟢
+- [49. Group Anagrams](0049-group-anagrams) 🟡
+- [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
+- [79. Word Search](0079-word-search) 🟡
+- [91. Decode Ways](0091-decode-ways) 🟡
+- [125. Valid Palindrome](0125-valid-palindrome) 🟢
+- [242. Valid Anagram](0242-valid-anagram) 🟢
+- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
+- [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
+- [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
+
+</details>
+<details>
 <summary><b>Tree</b> (12)</summary>
 
 - [98. Validate Binary Search Tree](0098-validate-binary-search-tree) 🟡
@@ -173,28 +191,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>String</b> (11)</summary>
-
-- [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
-- [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
-- [20. Valid Parentheses](0020-valid-parentheses) 🟢
-- [49. Group Anagrams](0049-group-anagrams) 🟡
-- [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
-- [79. Word Search](0079-word-search) 🟡
-- [125. Valid Palindrome](0125-valid-palindrome) 🟢
-- [242. Valid Anagram](0242-valid-anagram) 🟢
-- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
-- [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
-- [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
-
-</details>
-<details>
-<summary><b>Dynamic Programming</b> (10)</summary>
+<summary><b>Dynamic Programming</b> (11)</summary>
 
 - [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
 - [53. Maximum Subarray](0053-maximum-subarray) 🟡
 - [55. Jump Game](0055-jump-game) 🟡
 - [70. Climbing Stairs](0070-climbing-stairs) 🟢
+- [91. Decode Ways](0091-decode-ways) 🟡
 - [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
 - [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
 - [198. House Robber](0198-house-robber) 🟡
