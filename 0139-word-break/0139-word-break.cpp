@@ -14,10 +14,20 @@ public:
     bool wordBreak(string s, vector<string>& wordDict) {
         unordered_set<string> st;
         int n = s.size();
-        vector<int> dp(n,-1);
+        vector<int> dp(n+1,0);
         for(string& word : wordDict){
             st.insert(word);
         }
-        return f(s,0,n,st,dp);
+        dp[n] = 1;
+        for(int i = n-1;i >= 0;i--){
+            for(int l = i;l < n;l++){
+                string word = s.substr(i,l-i+1);
+                if((st.find(word) != st.end()) && dp[l+1] == 1){
+                    dp[i] = 1;
+                    break;
+                } 
+            }
+        }
+        return dp[0];
     }
 };
