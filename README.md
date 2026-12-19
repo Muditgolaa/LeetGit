@@ -8,12 +8,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **57** | 18 | 33 | 5 |
+| **58** | 18 | 34 | 5 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
+| 322 | [Coin Change](https://leetcode.com/problems/coin-change/) | 🟡 Medium | `Array` `Dynamic Programming` `Breadth-First Search` `Knapsack Problem` `Complete Knapsack` | [C++](0322-coin-change/0322-coin-change.cpp) | 2026-12-19 |
 | 91 | [Decode Ways](https://leetcode.com/problems/decode-ways/) | 🟡 Medium | `String` `Dynamic Programming` | [C++](0091-decode-ways/0091-decode-ways.cpp) | 2026-12-18 |
 | 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | 🟡 Medium | `Two Pointers` `String` `Dynamic Programming` | [C++](0647-palindromic-substrings/0647-palindromic-substrings.cpp) | 2026-12-15 |
 | 5 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | 🟡 Medium | `Two Pointers` `String` `Dynamic Programming` `Manacher` | [C++](0005-longest-palindromic-substring/0005-longest-palindromic-substring.cpp) | 2026-12-14 |
@@ -75,7 +76,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 ## By topic
 
 <details>
-<summary><b>Array</b> (22)</summary>
+<summary><b>Array</b> (23)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
@@ -98,6 +99,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
 - [238. Product of Array Except Self](0238-product-of-array-except-self) 🟡
 - [268. Missing Number](0268-missing-number) 🟢
+- [322. Coin Change](0322-coin-change) 🟡
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
 
 </details>
@@ -157,6 +159,23 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Dynamic Programming</b> (12)</summary>
+
+- [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
+- [53. Maximum Subarray](0053-maximum-subarray) 🟡
+- [55. Jump Game](0055-jump-game) 🟡
+- [70. Climbing Stairs](0070-climbing-stairs) 🟢
+- [91. Decode Ways](0091-decode-ways) 🟡
+- [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
+- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
+- [198. House Robber](0198-house-robber) 🟡
+- [213. House Robber II](0213-house-robber-ii) 🟡
+- [322. Coin Change](0322-coin-change) 🟡
+- [338. Counting Bits](0338-counting-bits) 🟢
+- [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
+
+</details>
+<details>
 <summary><b>String</b> (12)</summary>
 
 - [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
@@ -191,19 +210,17 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Dynamic Programming</b> (11)</summary>
+<summary><b>Breadth-First Search</b> (9)</summary>
 
-- [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
-- [53. Maximum Subarray](0053-maximum-subarray) 🟡
-- [55. Jump Game](0055-jump-game) 🟡
-- [70. Climbing Stairs](0070-climbing-stairs) 🟢
-- [91. Decode Ways](0091-decode-ways) 🟡
-- [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
-- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
-- [198. House Robber](0198-house-robber) 🟡
-- [213. House Robber II](0213-house-robber-ii) 🟡
-- [338. Counting Bits](0338-counting-bits) 🟢
-- [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
+- [100. Same Tree](0100-same-tree) 🟢
+- [102. Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal) 🟡
+- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
+- [133. Clone Graph](0133-clone-graph) 🟡
+- [200. Number of Islands](0200-number-of-islands) 🟡
+- [207. Course Schedule](0207-course-schedule) 🟡
+- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
+- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
+- [322. Coin Change](0322-coin-change) 🟡
 
 </details>
 <details>
@@ -218,19 +235,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [143. Reorder List](0143-reorder-list) 🟡
 - [295. Find Median from Data Stream](0295-find-median-from-data-stream) 🔴
 - [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
-
-</details>
-<details>
-<summary><b>Breadth-First Search</b> (8)</summary>
-
-- [100. Same Tree](0100-same-tree) 🟢
-- [102. Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal) 🟡
-- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
-- [133. Clone Graph](0133-clone-graph) 🟡
-- [200. Number of Islands](0200-number-of-islands) 🟡
-- [207. Course Schedule](0207-course-schedule) 🟡
-- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
-- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
 
 </details>
 <details>
@@ -403,6 +407,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Complete Knapsack</b> (1)</summary>
+
+- [322. Coin Change](0322-coin-change) 🟡
+
+</details>
+<details>
 <summary><b>Counting</b> (1)</summary>
 
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
@@ -436,6 +446,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Hash Function</b> (1)</summary>
 
 - [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
+
+</details>
+<details>
+<summary><b>Knapsack Problem</b> (1)</summary>
+
+- [322. Coin Change](0322-coin-change) 🟡
 
 </details>
 <details>
