@@ -8,12 +8,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **59** | 18 | 35 | 5 |
+| **60** | 18 | 36 | 5 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
+| 139 | [Word Break](https://leetcode.com/problems/word-break/) | 🟡 Medium | `Array` `Hash Table` `String` `Dynamic Programming` `Trie` `Memoization` `Brute-Force Search` | [C++](0139-word-break/0139-word-break.cpp) | 2026-12-19 |
 | 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | 🟡 Medium | `Array` `Dynamic Programming` | [C++](0152-maximum-product-subarray/0152-maximum-product-subarray.cpp) | 2026-12-19 |
 | 322 | [Coin Change](https://leetcode.com/problems/coin-change/) | 🟡 Medium | `Array` `Dynamic Programming` `Breadth-First Search` `Knapsack Problem` `Complete Knapsack` | [C++](0322-coin-change/0322-coin-change.cpp) | 2026-12-19 |
 | 91 | [Decode Ways](https://leetcode.com/problems/decode-ways/) | 🟡 Medium | `String` `Dynamic Programming` | [C++](0091-decode-ways/0091-decode-ways.cpp) | 2026-12-18 |
@@ -77,7 +78,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 ## By topic
 
 <details>
-<summary><b>Array</b> (24)</summary>
+<summary><b>Array</b> (25)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
@@ -93,6 +94,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
 - [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
 - [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
+- [139. Word Break](0139-word-break) 🟡
 - [152. Maximum Product Subarray](0152-maximum-product-subarray) 🟡
 - [153. Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array) 🟡
 - [198. House Robber](0198-house-robber) 🟡
@@ -103,6 +105,26 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [268. Missing Number](0268-missing-number) 🟢
 - [322. Coin Change](0322-coin-change) 🟡
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+
+</details>
+<details>
+<summary><b>Hash Table</b> (15)</summary>
+
+- [1. Two Sum](0001-two-sum) 🟢
+- [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
+- [49. Group Anagrams](0049-group-anagrams) 🟡
+- [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
+- [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
+- [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
+- [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
+- [133. Clone Graph](0133-clone-graph) 🟡
+- [139. Word Break](0139-word-break) 🟡
+- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
+- [217. Contains Duplicate](0217-contains-duplicate) 🟢
+- [242. Valid Anagram](0242-valid-anagram) 🟢
+- [268. Missing Number](0268-missing-number) 🟢
+- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+- [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
 
 </details>
 <details>
@@ -125,26 +147,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Hash Table</b> (14)</summary>
-
-- [1. Two Sum](0001-two-sum) 🟢
-- [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
-- [49. Group Anagrams](0049-group-anagrams) 🟡
-- [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
-- [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
-- [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
-- [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
-- [133. Clone Graph](0133-clone-graph) 🟡
-- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
-- [217. Contains Duplicate](0217-contains-duplicate) 🟢
-- [242. Valid Anagram](0242-valid-anagram) 🟢
-- [268. Missing Number](0268-missing-number) 🟢
-- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
-- [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
-
-</details>
-<details>
-<summary><b>Dynamic Programming</b> (13)</summary>
+<summary><b>Dynamic Programming</b> (14)</summary>
 
 - [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
 - [53. Maximum Subarray](0053-maximum-subarray) 🟡
@@ -153,11 +156,30 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [91. Decode Ways](0091-decode-ways) 🟡
 - [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
 - [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
+- [139. Word Break](0139-word-break) 🟡
 - [152. Maximum Product Subarray](0152-maximum-product-subarray) 🟡
 - [198. House Robber](0198-house-robber) 🟡
 - [213. House Robber II](0213-house-robber-ii) 🟡
 - [322. Coin Change](0322-coin-change) 🟡
 - [338. Counting Bits](0338-counting-bits) 🟢
+- [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
+
+</details>
+<details>
+<summary><b>String</b> (13)</summary>
+
+- [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
+- [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
+- [20. Valid Parentheses](0020-valid-parentheses) 🟢
+- [49. Group Anagrams](0049-group-anagrams) 🟡
+- [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
+- [79. Word Search](0079-word-search) 🟡
+- [91. Decode Ways](0091-decode-ways) 🟡
+- [125. Valid Palindrome](0125-valid-palindrome) 🟢
+- [139. Word Break](0139-word-break) 🟡
+- [242. Valid Anagram](0242-valid-anagram) 🟢
+- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
+- [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
 - [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
 
 </details>
@@ -176,23 +198,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [236. Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree) 🟡
 - [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
 - [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
-
-</details>
-<details>
-<summary><b>String</b> (12)</summary>
-
-- [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
-- [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
-- [20. Valid Parentheses](0020-valid-parentheses) 🟢
-- [49. Group Anagrams](0049-group-anagrams) 🟡
-- [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
-- [79. Word Search](0079-word-search) 🟡
-- [91. Decode Ways](0091-decode-ways) 🟡
-- [125. Valid Palindrome](0125-valid-palindrome) 🟢
-- [242. Valid Anagram](0242-valid-anagram) 🟢
-- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
-- [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
-- [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
 
 </details>
 <details>
@@ -384,6 +389,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Memoization</b> (2)</summary>
+
+- [70. Climbing Stairs](0070-climbing-stairs) 🟢
+- [139. Word Break](0139-word-break) 🟡
+
+</details>
+<details>
 <summary><b>Stack</b> (2)</summary>
 
 - [20. Valid Parentheses](0020-valid-parentheses) 🟢
@@ -401,6 +413,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Bracket Sequences</b> (1)</summary>
 
 - [20. Valid Parentheses](0020-valid-parentheses) 🟢
+
+</details>
+<details>
+<summary><b>Brute-Force Search</b> (1)</summary>
+
+- [139. Word Break](0139-word-break) 🟡
 
 </details>
 <details>
@@ -464,12 +482,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Memoization</b> (1)</summary>
-
-- [70. Climbing Stairs](0070-climbing-stairs) 🟢
-
-</details>
-<details>
 <summary><b>Merge Sort</b> (1)</summary>
 
 - [23. Merge k Sorted Lists](0023-merge-k-sorted-lists) 🔴
@@ -509,6 +521,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Tournament Sort</b> (1)</summary>
 
 - [23. Merge k Sorted Lists](0023-merge-k-sorted-lists) 🔴
+
+</details>
+<details>
+<summary><b>Trie</b> (1)</summary>
+
+- [139. Word Break](0139-word-break) 🟡
 
 </details>
 
