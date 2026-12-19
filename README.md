@@ -8,12 +8,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **58** | 18 | 34 | 5 |
+| **59** | 18 | 35 | 5 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
+| 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | 🟡 Medium | `Array` `Dynamic Programming` | [C++](0152-maximum-product-subarray/0152-maximum-product-subarray.cpp) | 2026-12-19 |
 | 322 | [Coin Change](https://leetcode.com/problems/coin-change/) | 🟡 Medium | `Array` `Dynamic Programming` `Breadth-First Search` `Knapsack Problem` `Complete Knapsack` | [C++](0322-coin-change/0322-coin-change.cpp) | 2026-12-19 |
 | 91 | [Decode Ways](https://leetcode.com/problems/decode-ways/) | 🟡 Medium | `String` `Dynamic Programming` | [C++](0091-decode-ways/0091-decode-ways.cpp) | 2026-12-18 |
 | 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | 🟡 Medium | `Two Pointers` `String` `Dynamic Programming` | [C++](0647-palindromic-substrings/0647-palindromic-substrings.cpp) | 2026-12-15 |
@@ -76,7 +77,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 ## By topic
 
 <details>
-<summary><b>Array</b> (23)</summary>
+<summary><b>Array</b> (24)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
@@ -92,6 +93,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
 - [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
 - [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
+- [152. Maximum Product Subarray](0152-maximum-product-subarray) 🟡
 - [153. Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array) 🟡
 - [198. House Robber](0198-house-robber) 🟡
 - [200. Number of Islands](0200-number-of-islands) 🟡
@@ -142,6 +144,24 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Dynamic Programming</b> (13)</summary>
+
+- [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
+- [53. Maximum Subarray](0053-maximum-subarray) 🟡
+- [55. Jump Game](0055-jump-game) 🟡
+- [70. Climbing Stairs](0070-climbing-stairs) 🟢
+- [91. Decode Ways](0091-decode-ways) 🟡
+- [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
+- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
+- [152. Maximum Product Subarray](0152-maximum-product-subarray) 🟡
+- [198. House Robber](0198-house-robber) 🟡
+- [213. House Robber II](0213-house-robber-ii) 🟡
+- [322. Coin Change](0322-coin-change) 🟡
+- [338. Counting Bits](0338-counting-bits) 🟢
+- [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
+
+</details>
+<details>
 <summary><b>Binary Tree</b> (12)</summary>
 
 - [98. Validate Binary Search Tree](0098-validate-binary-search-tree) 🟡
@@ -156,23 +176,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [236. Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree) 🟡
 - [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
 - [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
-
-</details>
-<details>
-<summary><b>Dynamic Programming</b> (12)</summary>
-
-- [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
-- [53. Maximum Subarray](0053-maximum-subarray) 🟡
-- [55. Jump Game](0055-jump-game) 🟡
-- [70. Climbing Stairs](0070-climbing-stairs) 🟢
-- [91. Decode Ways](0091-decode-ways) 🟡
-- [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
-- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
-- [198. House Robber](0198-house-robber) 🟡
-- [213. House Robber II](0213-house-robber-ii) 🟡
-- [322. Coin Change](0322-coin-change) 🟡
-- [338. Counting Bits](0338-counting-bits) 🟢
-- [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
 
 </details>
 <details>
