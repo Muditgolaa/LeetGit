@@ -8,7 +8,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **60** | 18 | 36 | 5 |
+| **61** | 18 | 37 | 5 |
 
 ## Problems
 
@@ -16,6 +16,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | ---: | --- | --- | --- | --- | --- |
 | 139 | [Word Break](https://leetcode.com/problems/word-break/) | 🟡 Medium | `Array` `Hash Table` `String` `Dynamic Programming` `Trie` `Memoization` `Brute-Force Search` | [C++](0139-word-break/0139-word-break.cpp) | 2026-12-19 |
 | 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | 🟡 Medium | `Array` `Dynamic Programming` | [C++](0152-maximum-product-subarray/0152-maximum-product-subarray.cpp) | 2026-12-19 |
+| 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | 🟡 Medium | `Array` `Binary Search` `Dynamic Programming` `Longest Increasing Subsequence` | [C++](0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.cpp) | 2026-12-19 |
 | 322 | [Coin Change](https://leetcode.com/problems/coin-change/) | 🟡 Medium | `Array` `Dynamic Programming` `Breadth-First Search` `Knapsack Problem` `Complete Knapsack` | [C++](0322-coin-change/0322-coin-change.cpp) | 2026-12-19 |
 | 91 | [Decode Ways](https://leetcode.com/problems/decode-ways/) | 🟡 Medium | `String` `Dynamic Programming` | [C++](0091-decode-ways/0091-decode-ways.cpp) | 2026-12-18 |
 | 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | 🟡 Medium | `Two Pointers` `String` `Dynamic Programming` | [C++](0647-palindromic-substrings/0647-palindromic-substrings.cpp) | 2026-12-15 |
@@ -78,7 +79,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 ## By topic
 
 <details>
-<summary><b>Array</b> (25)</summary>
+<summary><b>Array</b> (26)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
@@ -103,8 +104,29 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
 - [238. Product of Array Except Self](0238-product-of-array-except-self) 🟡
 - [268. Missing Number](0268-missing-number) 🟢
+- [300. Longest Increasing Subsequence](0300-longest-increasing-subsequence) 🟡
 - [322. Coin Change](0322-coin-change) 🟡
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+
+</details>
+<details>
+<summary><b>Dynamic Programming</b> (15)</summary>
+
+- [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
+- [53. Maximum Subarray](0053-maximum-subarray) 🟡
+- [55. Jump Game](0055-jump-game) 🟡
+- [70. Climbing Stairs](0070-climbing-stairs) 🟢
+- [91. Decode Ways](0091-decode-ways) 🟡
+- [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
+- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
+- [139. Word Break](0139-word-break) 🟡
+- [152. Maximum Product Subarray](0152-maximum-product-subarray) 🟡
+- [198. House Robber](0198-house-robber) 🟡
+- [213. House Robber II](0213-house-robber-ii) 🟡
+- [300. Longest Increasing Subsequence](0300-longest-increasing-subsequence) 🟡
+- [322. Coin Change](0322-coin-change) 🟡
+- [338. Counting Bits](0338-counting-bits) 🟢
+- [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
 
 </details>
 <details>
@@ -144,25 +166,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [236. Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree) 🟡
 - [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
 - [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
-
-</details>
-<details>
-<summary><b>Dynamic Programming</b> (14)</summary>
-
-- [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
-- [53. Maximum Subarray](0053-maximum-subarray) 🟡
-- [55. Jump Game](0055-jump-game) 🟡
-- [70. Climbing Stairs](0070-climbing-stairs) 🟢
-- [91. Decode Ways](0091-decode-ways) 🟡
-- [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
-- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
-- [139. Word Break](0139-word-break) 🟡
-- [152. Maximum Product Subarray](0152-maximum-product-subarray) 🟡
-- [198. House Robber](0198-house-robber) 🟡
-- [213. House Robber II](0213-house-robber-ii) 🟡
-- [322. Coin Change](0322-coin-change) 🟡
-- [338. Counting Bits](0338-counting-bits) 🟢
-- [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
 
 </details>
 <details>
@@ -290,20 +293,21 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Binary Search</b> (4)</summary>
+
+- [33. Search in Rotated Sorted Array](0033-search-in-rotated-sorted-array) 🟡
+- [153. Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array) 🟡
+- [268. Missing Number](0268-missing-number) 🟢
+- [300. Longest Increasing Subsequence](0300-longest-increasing-subsequence) 🟡
+
+</details>
+<details>
 <summary><b>Matrix</b> (4)</summary>
 
 - [54. Spiral Matrix](0054-spiral-matrix) 🟡
 - [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
 - [79. Word Search](0079-word-search) 🟡
 - [200. Number of Islands](0200-number-of-islands) 🟡
-
-</details>
-<details>
-<summary><b>Binary Search</b> (3)</summary>
-
-- [33. Search in Rotated Sorted Array](0033-search-in-rotated-sorted-array) 🟡
-- [153. Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array) 🟡
-- [268. Missing Number](0268-missing-number) 🟢
 
 </details>
 <details>
@@ -473,6 +477,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Knapsack Problem</b> (1)</summary>
 
 - [322. Coin Change](0322-coin-change) 🟡
+
+</details>
+<details>
+<summary><b>Longest Increasing Subsequence</b> (1)</summary>
+
+- [300. Longest Increasing Subsequence](0300-longest-increasing-subsequence) 🟡
 
 </details>
 <details>
