@@ -8,12 +8,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **61** | 18 | 37 | 5 |
+| **62** | 18 | 38 | 5 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
+| 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | 🟡 Medium | `Math` `Dynamic Programming` `Combinatorics` | [C++](0062-unique-paths/0062-unique-paths.cpp) | 2026-12-20 |
 | 139 | [Word Break](https://leetcode.com/problems/word-break/) | 🟡 Medium | `Array` `Hash Table` `String` `Dynamic Programming` `Trie` `Memoization` `Brute-Force Search` | [C++](0139-word-break/0139-word-break.cpp) | 2026-12-19 |
 | 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | 🟡 Medium | `Array` `Dynamic Programming` | [C++](0152-maximum-product-subarray/0152-maximum-product-subarray.cpp) | 2026-12-19 |
 | 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | 🟡 Medium | `Array` `Binary Search` `Dynamic Programming` `Longest Increasing Subsequence` | [C++](0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.cpp) | 2026-12-19 |
@@ -110,11 +111,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Dynamic Programming</b> (15)</summary>
+<summary><b>Dynamic Programming</b> (16)</summary>
 
 - [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
 - [53. Maximum Subarray](0053-maximum-subarray) 🟡
 - [55. Jump Game](0055-jump-game) 🟡
+- [62. Unique Paths](0062-unique-paths) 🟡
 - [70. Climbing Stairs](0070-climbing-stairs) 🟢
 - [91. Decode Ways](0091-decode-ways) 🟡
 - [121. Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock) 🟢
@@ -302,6 +304,15 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Math</b> (4)</summary>
+
+- [62. Unique Paths](0062-unique-paths) 🟡
+- [70. Climbing Stairs](0070-climbing-stairs) 🟢
+- [268. Missing Number](0268-missing-number) 🟢
+- [371. Sum of Two Integers](0371-sum-of-two-integers) 🟡
+
+</details>
+<details>
 <summary><b>Matrix</b> (4)</summary>
 
 - [54. Spiral Matrix](0054-spiral-matrix) 🟡
@@ -324,14 +335,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [23. Merge k Sorted Lists](0023-merge-k-sorted-lists) 🔴
 - [295. Find Median from Data Stream](0295-find-median-from-data-stream) 🔴
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
-
-</details>
-<details>
-<summary><b>Math</b> (3)</summary>
-
-- [70. Climbing Stairs](0070-climbing-stairs) 🟢
-- [268. Missing Number](0268-missing-number) 🟢
-- [371. Sum of Two Integers](0371-sum-of-two-integers) 🟡
 
 </details>
 <details>
@@ -429,6 +432,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Bucket Sort</b> (1)</summary>
 
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+
+</details>
+<details>
+<summary><b>Combinatorics</b> (1)</summary>
+
+- [62. Unique Paths](0062-unique-paths) 🟡
 
 </details>
 <details>
