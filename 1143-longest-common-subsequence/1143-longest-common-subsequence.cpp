@@ -6,10 +6,9 @@ public:
         if(dp[i][j] != -1) return dp[i][j];
         int take = 0;
         if(text1[i] == text2[j]){
-            take = 1 + f(text1,text2,i+1,j+1,m,n,dp);
+            return dp[i][j] = 1 + f(text1,text2,i+1,j+1,m,n,dp);
         }
-        int notTake = max(f(text1,text2,i+1,j,m,n,dp) , f(text1,text2,i,j+1,m,n,dp));
-        return dp[i][j] = max(take,notTake);
+        return dp[i][j] = max(f(text1,text2,i+1,j,m,n,dp) , f(text1,text2,i,j+1,m,n,dp));
     }
 
     int longestCommonSubsequence(string text1, string text2) {
