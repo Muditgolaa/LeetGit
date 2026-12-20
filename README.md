@@ -8,13 +8,14 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **62** | 18 | 38 | 5 |
+| **63** | 18 | 39 | 5 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
 | 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | 🟡 Medium | `Math` `Dynamic Programming` `Combinatorics` | [C++](0062-unique-paths/0062-unique-paths.cpp) | 2026-12-20 |
+| 1143 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | 🟡 Medium | `String` `Dynamic Programming` `Longest Common Subsequence` | [C++](1143-longest-common-subsequence/1143-longest-common-subsequence.cpp) | 2026-12-20 |
 | 139 | [Word Break](https://leetcode.com/problems/word-break/) | 🟡 Medium | `Array` `Hash Table` `String` `Dynamic Programming` `Trie` `Memoization` `Brute-Force Search` | [C++](0139-word-break/0139-word-break.cpp) | 2026-12-19 |
 | 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | 🟡 Medium | `Array` `Dynamic Programming` | [C++](0152-maximum-product-subarray/0152-maximum-product-subarray.cpp) | 2026-12-19 |
 | 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | 🟡 Medium | `Array` `Binary Search` `Dynamic Programming` `Longest Increasing Subsequence` | [C++](0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.cpp) | 2026-12-19 |
@@ -111,7 +112,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Dynamic Programming</b> (16)</summary>
+<summary><b>Dynamic Programming</b> (17)</summary>
 
 - [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
 - [53. Maximum Subarray](0053-maximum-subarray) 🟡
@@ -129,6 +130,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [322. Coin Change](0322-coin-change) 🟡
 - [338. Counting Bits](0338-counting-bits) 🟢
 - [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
+- [1143. Longest Common Subsequence](1143-longest-common-subsequence) 🟡
 
 </details>
 <details>
@@ -171,7 +173,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>String</b> (13)</summary>
+<summary><b>String</b> (14)</summary>
 
 - [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
 - [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
@@ -186,6 +188,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
 - [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
+- [1143. Longest Common Subsequence](1143-longest-common-subsequence) 🟡
 
 </details>
 <details>
@@ -486,6 +489,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Knapsack Problem</b> (1)</summary>
 
 - [322. Coin Change](0322-coin-change) 🟡
+
+</details>
+<details>
+<summary><b>Longest Common Subsequence</b> (1)</summary>
+
+- [1143. Longest Common Subsequence](1143-longest-common-subsequence) 🟡
 
 </details>
 <details>
