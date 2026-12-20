@@ -11,18 +11,16 @@ public:
     }
 
     int uniquePaths(int m, int n) {
-        vector<int> next(n+1,0) , curr(n+1,0);
-        curr[n-1] = 1;
-        next[n] = 0;
+        vector<int> dp(n+1,0);
+        dp[n-1] = 1;
         for(int i = m-1;i >= 0;i--){
             for(int j = n-1;j >= 0;j--){
                 if(i == m-1 && j == n-1) continue;
-                int right = curr[j+1];
-                int down = next[j];
-                curr[j] = right + down;
+                int right = dp[j+1];
+                int down = dp[j];
+                dp[j] = right + down;
             }
-            next = curr;
         }
-        return next[0];
+        return dp[0];
     }
 };
