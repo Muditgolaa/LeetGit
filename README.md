@@ -8,12 +8,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **63** | 18 | 39 | 5 |
+| **64** | 18 | 40 | 5 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
+| 417 | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | 🟡 Medium | `Array` `Depth-First Search` `Breadth-First Search` `Matrix` | [C++](0417-pacific-atlantic-water-flow/0417-pacific-atlantic-water-flow.cpp) | 2026-12-23 |
 | 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | 🟡 Medium | `Math` `Dynamic Programming` `Combinatorics` | [C++](0062-unique-paths/0062-unique-paths.cpp) | 2026-12-20 |
 | 1143 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | 🟡 Medium | `String` `Dynamic Programming` `Longest Common Subsequence` | [C++](1143-longest-common-subsequence/1143-longest-common-subsequence.cpp) | 2026-12-20 |
 | 139 | [Word Break](https://leetcode.com/problems/word-break/) | 🟡 Medium | `Array` `Hash Table` `String` `Dynamic Programming` `Trie` `Memoization` `Brute-Force Search` | [C++](0139-word-break/0139-word-break.cpp) | 2026-12-19 |
@@ -81,7 +82,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 ## By topic
 
 <details>
-<summary><b>Array</b> (26)</summary>
+<summary><b>Array</b> (27)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
@@ -109,6 +110,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [300. Longest Increasing Subsequence](0300-longest-increasing-subsequence) 🟡
 - [322. Coin Change](0322-coin-change) 🟡
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+- [417. Pacific Atlantic Water Flow](0417-pacific-atlantic-water-flow) 🟡
 
 </details>
 <details>
@@ -134,6 +136,26 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Depth-First Search</b> (15)</summary>
+
+- [79. Word Search](0079-word-search) 🟡
+- [98. Validate Binary Search Tree](0098-validate-binary-search-tree) 🟡
+- [100. Same Tree](0100-same-tree) 🟢
+- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
+- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
+- [133. Clone Graph](0133-clone-graph) 🟡
+- [200. Number of Islands](0200-number-of-islands) 🟡
+- [207. Course Schedule](0207-course-schedule) 🟡
+- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
+- [230. Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst) 🟡
+- [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
+- [236. Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree) 🟡
+- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
+- [417. Pacific Atlantic Water Flow](0417-pacific-atlantic-water-flow) 🟡
+- [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
+
+</details>
+<details>
 <summary><b>Hash Table</b> (15)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
@@ -151,25 +173,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [268. Missing Number](0268-missing-number) 🟢
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
-
-</details>
-<details>
-<summary><b>Depth-First Search</b> (14)</summary>
-
-- [79. Word Search](0079-word-search) 🟡
-- [98. Validate Binary Search Tree](0098-validate-binary-search-tree) 🟡
-- [100. Same Tree](0100-same-tree) 🟢
-- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
-- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
-- [133. Clone Graph](0133-clone-graph) 🟡
-- [200. Number of Islands](0200-number-of-islands) 🟡
-- [207. Course Schedule](0207-course-schedule) 🟡
-- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
-- [230. Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst) 🟡
-- [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
-- [236. Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree) 🟡
-- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
-- [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
 
 </details>
 <details>
@@ -226,7 +229,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Breadth-First Search</b> (9)</summary>
+<summary><b>Breadth-First Search</b> (10)</summary>
 
 - [100. Same Tree](0100-same-tree) 🟢
 - [102. Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal) 🟡
@@ -237,6 +240,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
 - [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
 - [322. Coin Change](0322-coin-change) 🟡
+- [417. Pacific Atlantic Water Flow](0417-pacific-atlantic-water-flow) 🟡
 
 </details>
 <details>
@@ -298,6 +302,16 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Matrix</b> (5)</summary>
+
+- [54. Spiral Matrix](0054-spiral-matrix) 🟡
+- [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
+- [79. Word Search](0079-word-search) 🟡
+- [200. Number of Islands](0200-number-of-islands) 🟡
+- [417. Pacific Atlantic Water Flow](0417-pacific-atlantic-water-flow) 🟡
+
+</details>
+<details>
 <summary><b>Binary Search</b> (4)</summary>
 
 - [33. Search in Rotated Sorted Array](0033-search-in-rotated-sorted-array) 🟡
@@ -313,15 +327,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [70. Climbing Stairs](0070-climbing-stairs) 🟢
 - [268. Missing Number](0268-missing-number) 🟢
 - [371. Sum of Two Integers](0371-sum-of-two-integers) 🟡
-
-</details>
-<details>
-<summary><b>Matrix</b> (4)</summary>
-
-- [54. Spiral Matrix](0054-spiral-matrix) 🟡
-- [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
-- [79. Word Search](0079-word-search) 🟡
-- [200. Number of Islands](0200-number-of-islands) 🟡
 
 </details>
 <details>
