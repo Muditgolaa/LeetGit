@@ -8,7 +8,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **66** | 18 | 42 | 5 |
+| **67** | 18 | 43 | 5 |
 
 ## Problems
 
@@ -16,6 +16,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | ---: | --- | --- | --- | --- | --- |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | 🟡 Medium | `Array` `Sorting` `Quicksort` | [C++](0056-merge-intervals/0056-merge-intervals.cpp) | 2026-12-26 |
 | 57 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | 🟡 Medium | `Array` | [C++](0057-insert-interval/0057-insert-interval.cpp) | 2026-12-26 |
+| 435 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | 🟡 Medium | `Array` `Dynamic Programming` `Greedy` `Sorting` | [C++](0435-non-overlapping-intervals/0435-non-overlapping-intervals.cpp) | 2026-12-26 |
 | 417 | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | 🟡 Medium | `Array` `Depth-First Search` `Breadth-First Search` `Matrix` | [C++](0417-pacific-atlantic-water-flow/0417-pacific-atlantic-water-flow.cpp) | 2026-12-23 |
 | 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | 🟡 Medium | `Math` `Dynamic Programming` `Combinatorics` | [C++](0062-unique-paths/0062-unique-paths.cpp) | 2026-12-20 |
 | 1143 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | 🟡 Medium | `String` `Dynamic Programming` `Longest Common Subsequence` | [C++](1143-longest-common-subsequence/1143-longest-common-subsequence.cpp) | 2026-12-20 |
@@ -84,7 +85,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 ## By topic
 
 <details>
-<summary><b>Array</b> (29)</summary>
+<summary><b>Array</b> (30)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
@@ -115,10 +116,11 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [322. Coin Change](0322-coin-change) 🟡
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
 - [417. Pacific Atlantic Water Flow](0417-pacific-atlantic-water-flow) 🟡
+- [435. Non-overlapping Intervals](0435-non-overlapping-intervals) 🟡
 
 </details>
 <details>
-<summary><b>Dynamic Programming</b> (17)</summary>
+<summary><b>Dynamic Programming</b> (18)</summary>
 
 - [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
 - [53. Maximum Subarray](0053-maximum-subarray) 🟡
@@ -135,6 +137,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [300. Longest Increasing Subsequence](0300-longest-increasing-subsequence) 🟡
 - [322. Coin Change](0322-coin-change) 🟡
 - [338. Counting Bits](0338-counting-bits) 🟢
+- [435. Non-overlapping Intervals](0435-non-overlapping-intervals) 🟡
 - [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
 - [1143. Longest Common Subsequence](1143-longest-common-subsequence) 🟡
 
@@ -248,6 +251,20 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Sorting</b> (9)</summary>
+
+- [15. 3Sum](0015-3sum) 🟡
+- [49. Group Anagrams](0049-group-anagrams) 🟡
+- [56. Merge Intervals](0056-merge-intervals) 🟡
+- [217. Contains Duplicate](0217-contains-duplicate) 🟢
+- [242. Valid Anagram](0242-valid-anagram) 🟢
+- [268. Missing Number](0268-missing-number) 🟢
+- [295. Find Median from Data Stream](0295-find-median-from-data-stream) 🔴
+- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+- [435. Non-overlapping Intervals](0435-non-overlapping-intervals) 🟡
+
+</details>
+<details>
 <summary><b>Two Pointers</b> (9)</summary>
 
 - [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
@@ -259,19 +276,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [143. Reorder List](0143-reorder-list) 🟡
 - [295. Find Median from Data Stream](0295-find-median-from-data-stream) 🔴
 - [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
-
-</details>
-<details>
-<summary><b>Sorting</b> (8)</summary>
-
-- [15. 3Sum](0015-3sum) 🟡
-- [49. Group Anagrams](0049-group-anagrams) 🟡
-- [56. Merge Intervals](0056-merge-intervals) 🟡
-- [217. Contains Duplicate](0217-contains-duplicate) 🟢
-- [242. Valid Anagram](0242-valid-anagram) 🟢
-- [268. Missing Number](0268-missing-number) 🟢
-- [295. Find Median from Data Stream](0295-find-median-from-data-stream) 🔴
-- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
 
 </details>
 <details>
@@ -343,6 +347,14 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Greedy</b> (3)</summary>
+
+- [11. Container With Most Water](0011-container-with-most-water) 🟡
+- [55. Jump Game](0055-jump-game) 🟡
+- [435. Non-overlapping Intervals](0435-non-overlapping-intervals) 🟡
+
+</details>
+<details>
 <summary><b>Heap (Priority Queue)</b> (3)</summary>
 
 - [23. Merge k Sorted Lists](0023-merge-k-sorted-lists) 🔴
@@ -392,13 +404,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 - [133. Clone Graph](0133-clone-graph) 🟡
 - [207. Course Schedule](0207-course-schedule) 🟡
-
-</details>
-<details>
-<summary><b>Greedy</b> (2)</summary>
-
-- [11. Container With Most Water](0011-container-with-most-water) 🟡
-- [55. Jump Game](0055-jump-game) 🟡
 
 </details>
 <details>
