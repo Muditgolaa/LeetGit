@@ -8,12 +8,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **64** | 18 | 40 | 5 |
+| **65** | 18 | 41 | 5 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
+| 57 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | 🟡 Medium | `Array` | [C++](0057-insert-interval/0057-insert-interval.cpp) | 2026-12-26 |
 | 417 | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | 🟡 Medium | `Array` `Depth-First Search` `Breadth-First Search` `Matrix` | [C++](0417-pacific-atlantic-water-flow/0417-pacific-atlantic-water-flow.cpp) | 2026-12-23 |
 | 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | 🟡 Medium | `Math` `Dynamic Programming` `Combinatorics` | [C++](0062-unique-paths/0062-unique-paths.cpp) | 2026-12-20 |
 | 1143 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | 🟡 Medium | `String` `Dynamic Programming` `Longest Common Subsequence` | [C++](1143-longest-common-subsequence/1143-longest-common-subsequence.cpp) | 2026-12-20 |
@@ -82,7 +83,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 ## By topic
 
 <details>
-<summary><b>Array</b> (27)</summary>
+<summary><b>Array</b> (28)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
@@ -93,6 +94,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [53. Maximum Subarray](0053-maximum-subarray) 🟡
 - [54. Spiral Matrix](0054-spiral-matrix) 🟡
 - [55. Jump Game](0055-jump-game) 🟡
+- [57. Insert Interval](0057-insert-interval) 🟡
 - [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
 - [79. Word Search](0079-word-search) 🟡
 - [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
