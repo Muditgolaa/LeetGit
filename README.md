@@ -8,12 +8,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **65** | 18 | 41 | 5 |
+| **66** | 18 | 42 | 5 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
+| 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | 🟡 Medium | `Array` `Sorting` `Quicksort` | [C++](0056-merge-intervals/0056-merge-intervals.cpp) | 2026-12-26 |
 | 57 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | 🟡 Medium | `Array` | [C++](0057-insert-interval/0057-insert-interval.cpp) | 2026-12-26 |
 | 417 | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | 🟡 Medium | `Array` `Depth-First Search` `Breadth-First Search` `Matrix` | [C++](0417-pacific-atlantic-water-flow/0417-pacific-atlantic-water-flow.cpp) | 2026-12-23 |
 | 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | 🟡 Medium | `Math` `Dynamic Programming` `Combinatorics` | [C++](0062-unique-paths/0062-unique-paths.cpp) | 2026-12-20 |
@@ -83,7 +84,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 ## By topic
 
 <details>
-<summary><b>Array</b> (28)</summary>
+<summary><b>Array</b> (29)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
@@ -94,6 +95,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [53. Maximum Subarray](0053-maximum-subarray) 🟡
 - [54. Spiral Matrix](0054-spiral-matrix) 🟡
 - [55. Jump Game](0055-jump-game) 🟡
+- [56. Merge Intervals](0056-merge-intervals) 🟡
 - [57. Insert Interval](0057-insert-interval) 🟡
 - [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
 - [79. Word Search](0079-word-search) 🟡
@@ -260,10 +262,11 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Sorting</b> (7)</summary>
+<summary><b>Sorting</b> (8)</summary>
 
 - [15. 3Sum](0015-3sum) 🟡
 - [49. Group Anagrams](0049-group-anagrams) 🟡
+- [56. Merge Intervals](0056-merge-intervals) 🟡
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
 - [242. Valid Anagram](0242-valid-anagram) 🟢
 - [268. Missing Number](0268-missing-number) 🟢
@@ -532,6 +535,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Quickselect</b> (1)</summary>
 
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+
+</details>
+<details>
+<summary><b>Quicksort</b> (1)</summary>
+
+- [56. Merge Intervals](0056-merge-intervals) 🟡
 
 </details>
 <details>
