@@ -8,13 +8,14 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **68** | 18 | 44 | 5 |
+| **69** | 18 | 45 | 5 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
 | 208 | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | 🟡 Medium | `Hash Table` `String` `Design` `Trie` | [C++](0208-implement-trie-prefix-tree/0208-implement-trie-prefix-tree.cpp) | 2026-12-27 |
+| 211 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | 🟡 Medium | `String` `Depth-First Search` `Design` `Trie` | [C++](0211-design-add-and-search-words-data-structure/0211-design-add-and-search-words-data-structure.cpp) | 2026-12-27 |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | 🟡 Medium | `Array` `Sorting` `Quicksort` | [C++](0056-merge-intervals/0056-merge-intervals.cpp) | 2026-12-26 |
 | 57 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | 🟡 Medium | `Array` | [C++](0057-insert-interval/0057-insert-interval.cpp) | 2026-12-26 |
 | 435 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | 🟡 Medium | `Array` `Dynamic Programming` `Greedy` `Sorting` | [C++](0435-non-overlapping-intervals/0435-non-overlapping-intervals.cpp) | 2026-12-26 |
@@ -144,6 +145,27 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Depth-First Search</b> (16)</summary>
+
+- [79. Word Search](0079-word-search) 🟡
+- [98. Validate Binary Search Tree](0098-validate-binary-search-tree) 🟡
+- [100. Same Tree](0100-same-tree) 🟢
+- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
+- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
+- [133. Clone Graph](0133-clone-graph) 🟡
+- [200. Number of Islands](0200-number-of-islands) 🟡
+- [207. Course Schedule](0207-course-schedule) 🟡
+- [211. Design Add and Search Words Data Structure](0211-design-add-and-search-words-data-structure) 🟡
+- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
+- [230. Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst) 🟡
+- [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
+- [236. Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree) 🟡
+- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
+- [417. Pacific Atlantic Water Flow](0417-pacific-atlantic-water-flow) 🟡
+- [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
+
+</details>
+<details>
 <summary><b>Hash Table</b> (16)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
@@ -165,27 +187,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Depth-First Search</b> (15)</summary>
-
-- [79. Word Search](0079-word-search) 🟡
-- [98. Validate Binary Search Tree](0098-validate-binary-search-tree) 🟡
-- [100. Same Tree](0100-same-tree) 🟢
-- [104. Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree) 🟢
-- [124. Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum) 🔴
-- [133. Clone Graph](0133-clone-graph) 🟡
-- [200. Number of Islands](0200-number-of-islands) 🟡
-- [207. Course Schedule](0207-course-schedule) 🟡
-- [226. Invert Binary Tree](0226-invert-binary-tree) 🟢
-- [230. Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst) 🟡
-- [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
-- [236. Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree) 🟡
-- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
-- [417. Pacific Atlantic Water Flow](0417-pacific-atlantic-water-flow) 🟡
-- [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
-
-</details>
-<details>
-<summary><b>String</b> (15)</summary>
+<summary><b>String</b> (16)</summary>
 
 - [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
 - [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
@@ -197,6 +199,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [125. Valid Palindrome](0125-valid-palindrome) 🟢
 - [139. Word Break](0139-word-break) 🟡
 - [208. Implement Trie (Prefix Tree)](0208-implement-trie-prefix-tree) 🟡
+- [211. Design Add and Search Words Data Structure](0211-design-add-and-search-words-data-structure) 🟡
 - [242. Valid Anagram](0242-valid-anagram) 🟢
 - [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
@@ -333,6 +336,15 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Design</b> (4)</summary>
+
+- [208. Implement Trie (Prefix Tree)](0208-implement-trie-prefix-tree) 🟡
+- [211. Design Add and Search Words Data Structure](0211-design-add-and-search-words-data-structure) 🟡
+- [295. Find Median from Data Stream](0295-find-median-from-data-stream) 🔴
+- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
+
+</details>
+<details>
 <summary><b>Math</b> (4)</summary>
 
 - [62. Unique Paths](0062-unique-paths) 🟡
@@ -347,14 +359,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [98. Validate Binary Search Tree](0098-validate-binary-search-tree) 🟡
 - [230. Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst) 🟡
 - [235. Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree) 🟡
-
-</details>
-<details>
-<summary><b>Design</b> (3)</summary>
-
-- [208. Implement Trie (Prefix Tree)](0208-implement-trie-prefix-tree) 🟡
-- [295. Find Median from Data Stream](0295-find-median-from-data-stream) 🔴
-- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
 
 </details>
 <details>
@@ -387,6 +391,14 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
 - [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
+
+</details>
+<details>
+<summary><b>Trie</b> (3)</summary>
+
+- [139. Word Break](0139-word-break) 🟡
+- [208. Implement Trie (Prefix Tree)](0208-implement-trie-prefix-tree) 🟡
+- [211. Design Add and Search Words Data Structure](0211-design-add-and-search-words-data-structure) 🟡
 
 </details>
 <details>
@@ -429,13 +441,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 - [20. Valid Parentheses](0020-valid-parentheses) 🟢
 - [143. Reorder List](0143-reorder-list) 🟡
-
-</details>
-<details>
-<summary><b>Trie</b> (2)</summary>
-
-- [139. Word Break](0139-word-break) 🟡
-- [208. Implement Trie (Prefix Tree)](0208-implement-trie-prefix-tree) 🟡
 
 </details>
 <details>
