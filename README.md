@@ -8,7 +8,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **69** | 18 | 45 | 5 |
+| **70** | 18 | 45 | 6 |
 
 ## Problems
 
@@ -16,6 +16,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 | ---: | --- | --- | --- | --- | --- |
 | 208 | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | 🟡 Medium | `Hash Table` `String` `Design` `Trie` | [C++](0208-implement-trie-prefix-tree/0208-implement-trie-prefix-tree.cpp) | 2026-12-27 |
 | 211 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | 🟡 Medium | `String` `Depth-First Search` `Design` `Trie` | [C++](0211-design-add-and-search-words-data-structure/0211-design-add-and-search-words-data-structure.cpp) | 2026-12-27 |
+| 212 | [Word Search II](https://leetcode.com/problems/word-search-ii/) | 🔴 Hard | `Array` `String` `Backtracking` `Trie` `Matrix` | [C++](0212-word-search-ii/0212-word-search-ii.cpp) | 2026-12-27 |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | 🟡 Medium | `Array` `Sorting` `Quicksort` | [C++](0056-merge-intervals/0056-merge-intervals.cpp) | 2026-12-26 |
 | 57 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | 🟡 Medium | `Array` | [C++](0057-insert-interval/0057-insert-interval.cpp) | 2026-12-26 |
 | 435 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | 🟡 Medium | `Array` `Dynamic Programming` `Greedy` `Sorting` | [C++](0435-non-overlapping-intervals/0435-non-overlapping-intervals.cpp) | 2026-12-26 |
@@ -87,7 +88,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 ## By topic
 
 <details>
-<summary><b>Array</b> (30)</summary>
+<summary><b>Array</b> (31)</summary>
 
 - [1. Two Sum](0001-two-sum) 🟢
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
@@ -110,6 +111,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [153. Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array) 🟡
 - [198. House Robber](0198-house-robber) 🟡
 - [200. Number of Islands](0200-number-of-islands) 🟡
+- [212. Word Search II](0212-word-search-ii) 🔴
 - [213. House Robber II](0213-house-robber-ii) 🟡
 - [217. Contains Duplicate](0217-contains-duplicate) 🟢
 - [238. Product of Array Except Self](0238-product-of-array-except-self) 🟡
@@ -140,6 +142,28 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [322. Coin Change](0322-coin-change) 🟡
 - [338. Counting Bits](0338-counting-bits) 🟢
 - [435. Non-overlapping Intervals](0435-non-overlapping-intervals) 🟡
+- [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
+- [1143. Longest Common Subsequence](1143-longest-common-subsequence) 🟡
+
+</details>
+<details>
+<summary><b>String</b> (17)</summary>
+
+- [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
+- [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
+- [20. Valid Parentheses](0020-valid-parentheses) 🟢
+- [49. Group Anagrams](0049-group-anagrams) 🟡
+- [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
+- [79. Word Search](0079-word-search) 🟡
+- [91. Decode Ways](0091-decode-ways) 🟡
+- [125. Valid Palindrome](0125-valid-palindrome) 🟢
+- [139. Word Break](0139-word-break) 🟡
+- [208. Implement Trie (Prefix Tree)](0208-implement-trie-prefix-tree) 🟡
+- [211. Design Add and Search Words Data Structure](0211-design-add-and-search-words-data-structure) 🟡
+- [212. Word Search II](0212-word-search-ii) 🔴
+- [242. Valid Anagram](0242-valid-anagram) 🟢
+- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
+- [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
 - [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
 - [1143. Longest Common Subsequence](1143-longest-common-subsequence) 🟡
 
@@ -184,27 +208,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [268. Missing Number](0268-missing-number) 🟢
 - [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
-
-</details>
-<details>
-<summary><b>String</b> (16)</summary>
-
-- [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
-- [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
-- [20. Valid Parentheses](0020-valid-parentheses) 🟢
-- [49. Group Anagrams](0049-group-anagrams) 🟡
-- [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
-- [79. Word Search](0079-word-search) 🟡
-- [91. Decode Ways](0091-decode-ways) 🟡
-- [125. Valid Palindrome](0125-valid-palindrome) 🟢
-- [139. Word Break](0139-word-break) 🟡
-- [208. Implement Trie (Prefix Tree)](0208-implement-trie-prefix-tree) 🟡
-- [211. Design Add and Search Words Data Structure](0211-design-add-and-search-words-data-structure) 🟡
-- [242. Valid Anagram](0242-valid-anagram) 🟢
-- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
-- [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
-- [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
-- [1143. Longest Common Subsequence](1143-longest-common-subsequence) 🟡
 
 </details>
 <details>
@@ -307,6 +310,17 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Matrix</b> (6)</summary>
+
+- [54. Spiral Matrix](0054-spiral-matrix) 🟡
+- [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
+- [79. Word Search](0079-word-search) 🟡
+- [200. Number of Islands](0200-number-of-islands) 🟡
+- [212. Word Search II](0212-word-search-ii) 🔴
+- [417. Pacific Atlantic Water Flow](0417-pacific-atlantic-water-flow) 🟡
+
+</details>
+<details>
 <summary><b>Bit Manipulation</b> (5)</summary>
 
 - [190. Reverse Bits](0190-reverse-bits) 🟢
@@ -314,16 +328,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [268. Missing Number](0268-missing-number) 🟢
 - [338. Counting Bits](0338-counting-bits) 🟢
 - [371. Sum of Two Integers](0371-sum-of-two-integers) 🟡
-
-</details>
-<details>
-<summary><b>Matrix</b> (5)</summary>
-
-- [54. Spiral Matrix](0054-spiral-matrix) 🟡
-- [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
-- [79. Word Search](0079-word-search) 🟡
-- [200. Number of Islands](0200-number-of-islands) 🟡
-- [417. Pacific Atlantic Water Flow](0417-pacific-atlantic-water-flow) 🟡
 
 </details>
 <details>
@@ -351,6 +355,23 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [70. Climbing Stairs](0070-climbing-stairs) 🟢
 - [268. Missing Number](0268-missing-number) 🟢
 - [371. Sum of Two Integers](0371-sum-of-two-integers) 🟡
+
+</details>
+<details>
+<summary><b>Trie</b> (4)</summary>
+
+- [139. Word Break](0139-word-break) 🟡
+- [208. Implement Trie (Prefix Tree)](0208-implement-trie-prefix-tree) 🟡
+- [211. Design Add and Search Words Data Structure](0211-design-add-and-search-words-data-structure) 🟡
+- [212. Word Search II](0212-word-search-ii) 🔴
+
+</details>
+<details>
+<summary><b>Backtracking</b> (3)</summary>
+
+- [39. Combination Sum](0039-combination-sum) 🟡
+- [79. Word Search](0079-word-search) 🟡
+- [212. Word Search II](0212-word-search-ii) 🔴
 
 </details>
 <details>
@@ -391,21 +412,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
 - [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
-
-</details>
-<details>
-<summary><b>Trie</b> (3)</summary>
-
-- [139. Word Break](0139-word-break) 🟡
-- [208. Implement Trie (Prefix Tree)](0208-implement-trie-prefix-tree) 🟡
-- [211. Design Add and Search Words Data Structure](0211-design-add-and-search-words-data-structure) 🟡
-
-</details>
-<details>
-<summary><b>Backtracking</b> (2)</summary>
-
-- [39. Combination Sum](0039-combination-sum) 🟡
-- [79. Word Search](0079-word-search) 🟡
 
 </details>
 <details>
