@@ -8,12 +8,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **67** | 18 | 43 | 5 |
+| **68** | 18 | 44 | 5 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
+| 208 | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | 🟡 Medium | `Hash Table` `String` `Design` `Trie` | [C++](0208-implement-trie-prefix-tree/0208-implement-trie-prefix-tree.cpp) | 2026-12-27 |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | 🟡 Medium | `Array` `Sorting` `Quicksort` | [C++](0056-merge-intervals/0056-merge-intervals.cpp) | 2026-12-26 |
 | 57 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | 🟡 Medium | `Array` | [C++](0057-insert-interval/0057-insert-interval.cpp) | 2026-12-26 |
 | 435 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | 🟡 Medium | `Array` `Dynamic Programming` `Greedy` `Sorting` | [C++](0435-non-overlapping-intervals/0435-non-overlapping-intervals.cpp) | 2026-12-26 |
@@ -143,6 +144,27 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Hash Table</b> (16)</summary>
+
+- [1. Two Sum](0001-two-sum) 🟢
+- [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
+- [49. Group Anagrams](0049-group-anagrams) 🟡
+- [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
+- [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
+- [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
+- [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
+- [133. Clone Graph](0133-clone-graph) 🟡
+- [139. Word Break](0139-word-break) 🟡
+- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
+- [208. Implement Trie (Prefix Tree)](0208-implement-trie-prefix-tree) 🟡
+- [217. Contains Duplicate](0217-contains-duplicate) 🟢
+- [242. Valid Anagram](0242-valid-anagram) 🟢
+- [268. Missing Number](0268-missing-number) 🟢
+- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+- [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
+
+</details>
+<details>
 <summary><b>Depth-First Search</b> (15)</summary>
 
 - [79. Word Search](0079-word-search) 🟡
@@ -163,27 +185,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Hash Table</b> (15)</summary>
-
-- [1. Two Sum](0001-two-sum) 🟢
-- [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
-- [49. Group Anagrams](0049-group-anagrams) 🟡
-- [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
-- [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
-- [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
-- [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
-- [133. Clone Graph](0133-clone-graph) 🟡
-- [139. Word Break](0139-word-break) 🟡
-- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
-- [217. Contains Duplicate](0217-contains-duplicate) 🟢
-- [242. Valid Anagram](0242-valid-anagram) 🟢
-- [268. Missing Number](0268-missing-number) 🟢
-- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
-- [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
-
-</details>
-<details>
-<summary><b>String</b> (14)</summary>
+<summary><b>String</b> (15)</summary>
 
 - [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
 - [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
@@ -194,6 +196,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [91. Decode Ways](0091-decode-ways) 🟡
 - [125. Valid Palindrome](0125-valid-palindrome) 🟢
 - [139. Word Break](0139-word-break) 🟡
+- [208. Implement Trie (Prefix Tree)](0208-implement-trie-prefix-tree) 🟡
 - [242. Valid Anagram](0242-valid-anagram) 🟢
 - [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
@@ -347,6 +350,14 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Design</b> (3)</summary>
+
+- [208. Implement Trie (Prefix Tree)](0208-implement-trie-prefix-tree) 🟡
+- [295. Find Median from Data Stream](0295-find-median-from-data-stream) 🔴
+- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
+
+</details>
+<details>
 <summary><b>Greedy</b> (3)</summary>
 
 - [11. Container With Most Water](0011-container-with-most-water) 🟡
@@ -393,13 +404,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>Design</b> (2)</summary>
-
-- [295. Find Median from Data Stream](0295-find-median-from-data-stream) 🔴
-- [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
-
-</details>
-<details>
 <summary><b>Graph Theory</b> (2)</summary>
 
 - [133. Clone Graph](0133-clone-graph) 🟡
@@ -425,6 +429,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 - [20. Valid Parentheses](0020-valid-parentheses) 🟢
 - [143. Reorder List](0143-reorder-list) 🟡
+
+</details>
+<details>
+<summary><b>Trie</b> (2)</summary>
+
+- [139. Word Break](0139-word-break) 🟡
+- [208. Implement Trie (Prefix Tree)](0208-implement-trie-prefix-tree) 🟡
 
 </details>
 <details>
@@ -570,12 +581,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Tournament Sort</b> (1)</summary>
 
 - [23. Merge k Sorted Lists](0023-merge-k-sorted-lists) 🔴
-
-</details>
-<details>
-<summary><b>Trie</b> (1)</summary>
-
-- [139. Word Break](0139-word-break) 🟡
 
 </details>
 
