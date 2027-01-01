@@ -8,12 +8,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **70** | 18 | 45 | 6 |
+| **71** | 19 | 45 | 6 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | 🟢 Easy | `Binary Search` `Interactive` | [C++](0278-first-bad-version/0278-first-bad-version.cpp) | 2027-01-01 |
 | 208 | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | 🟡 Medium | `Hash Table` `String` `Design` `Trie` | [C++](0208-implement-trie-prefix-tree/0208-implement-trie-prefix-tree.cpp) | 2026-12-27 |
 | 211 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | 🟡 Medium | `String` `Depth-First Search` `Design` `Trie` | [C++](0211-design-add-and-search-words-data-structure/0211-design-add-and-search-words-data-structure.cpp) | 2026-12-27 |
 | 212 | [Word Search II](https://leetcode.com/problems/word-search-ii/) | 🔴 Hard | `Array` `String` `Backtracking` `Trie` `Matrix` | [C++](0212-word-search-ii/0212-word-search-ii.cpp) | 2026-12-27 |
@@ -321,6 +322,16 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
+<summary><b>Binary Search</b> (5)</summary>
+
+- [33. Search in Rotated Sorted Array](0033-search-in-rotated-sorted-array) 🟡
+- [153. Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array) 🟡
+- [268. Missing Number](0268-missing-number) 🟢
+- [278. First Bad Version](0278-first-bad-version) 🟢
+- [300. Longest Increasing Subsequence](0300-longest-increasing-subsequence) 🟡
+
+</details>
+<details>
 <summary><b>Bit Manipulation</b> (5)</summary>
 
 - [190. Reverse Bits](0190-reverse-bits) 🟢
@@ -328,15 +339,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [268. Missing Number](0268-missing-number) 🟢
 - [338. Counting Bits](0338-counting-bits) 🟢
 - [371. Sum of Two Integers](0371-sum-of-two-integers) 🟡
-
-</details>
-<details>
-<summary><b>Binary Search</b> (4)</summary>
-
-- [33. Search in Rotated Sorted Array](0033-search-in-rotated-sorted-array) 🟡
-- [153. Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array) 🟡
-- [268. Missing Number](0268-missing-number) 🟢
-- [300. Longest Increasing Subsequence](0300-longest-increasing-subsequence) 🟡
 
 </details>
 <details>
@@ -520,6 +522,12 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 <summary><b>Hash Function</b> (1)</summary>
 
 - [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
+
+</details>
+<details>
+<summary><b>Interactive</b> (1)</summary>
+
+- [278. First Bad Version](0278-first-bad-version) 🟢
 
 </details>
 <details>
