@@ -8,12 +8,13 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 | Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 | :---: | :---: | :---: | :---: |
-| **71** | 19 | 45 | 6 |
+| **72** | 20 | 45 | 6 |
 
 ## Problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 | ---: | --- | --- | --- | --- | --- |
+| 1796 | [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | 🟢 Easy | `Hash Table` `String` | [C++](1796-second-largest-digit-in-a-string/1796-second-largest-digit-in-a-string.cpp) | 2027-01-02 |
 | 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | 🟢 Easy | `Binary Search` `Interactive` | [C++](0278-first-bad-version/0278-first-bad-version.cpp) | 2027-01-01 |
 | 208 | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | 🟡 Medium | `Hash Table` `String` `Design` `Trie` | [C++](0208-implement-trie-prefix-tree/0208-implement-trie-prefix-tree.cpp) | 2026-12-27 |
 | 211 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | 🟡 Medium | `String` `Depth-First Search` `Design` `Trie` | [C++](0211-design-add-and-search-words-data-structure/0211-design-add-and-search-words-data-structure.cpp) | 2026-12-27 |
@@ -148,7 +149,7 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 
 </details>
 <details>
-<summary><b>String</b> (17)</summary>
+<summary><b>String</b> (18)</summary>
 
 - [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
 - [5. Longest Palindromic Substring](0005-longest-palindromic-substring) 🟡
@@ -167,6 +168,29 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
 - [647. Palindromic Substrings](0647-palindromic-substrings) 🟡
 - [1143. Longest Common Subsequence](1143-longest-common-subsequence) 🟡
+- [1796. Second Largest Digit in a String](1796-second-largest-digit-in-a-string) 🟢
+
+</details>
+<details>
+<summary><b>Hash Table</b> (17)</summary>
+
+- [1. Two Sum](0001-two-sum) 🟢
+- [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
+- [49. Group Anagrams](0049-group-anagrams) 🟡
+- [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
+- [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
+- [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
+- [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
+- [133. Clone Graph](0133-clone-graph) 🟡
+- [139. Word Break](0139-word-break) 🟡
+- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
+- [208. Implement Trie (Prefix Tree)](0208-implement-trie-prefix-tree) 🟡
+- [217. Contains Duplicate](0217-contains-duplicate) 🟢
+- [242. Valid Anagram](0242-valid-anagram) 🟢
+- [268. Missing Number](0268-missing-number) 🟢
+- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
+- [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
+- [1796. Second Largest Digit in a String](1796-second-largest-digit-in-a-string) 🟢
 
 </details>
 <details>
@@ -188,27 +212,6 @@ My accepted LeetCode solutions, committed automatically every time I solve one.
 - [297. Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree) 🔴
 - [417. Pacific Atlantic Water Flow](0417-pacific-atlantic-water-flow) 🟡
 - [572. Subtree of Another Tree](0572-subtree-of-another-tree) 🟢
-
-</details>
-<details>
-<summary><b>Hash Table</b> (16)</summary>
-
-- [1. Two Sum](0001-two-sum) 🟢
-- [3. Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters) 🟡
-- [49. Group Anagrams](0049-group-anagrams) 🟡
-- [73. Set Matrix Zeroes](0073-set-matrix-zeroes) 🟡
-- [76. Minimum Window Substring](0076-minimum-window-substring) 🔴
-- [105. Construct Binary Tree from Preorder and Inorder Traversal](0105-construct-binary-tree-from-preorder-and-inorder-traversal) 🟡
-- [128. Longest Consecutive Sequence](0128-longest-consecutive-sequence) 🟡
-- [133. Clone Graph](0133-clone-graph) 🟡
-- [139. Word Break](0139-word-break) 🟡
-- [141. Linked List Cycle](0141-linked-list-cycle) 🟢
-- [208. Implement Trie (Prefix Tree)](0208-implement-trie-prefix-tree) 🟡
-- [217. Contains Duplicate](0217-contains-duplicate) 🟢
-- [242. Valid Anagram](0242-valid-anagram) 🟢
-- [268. Missing Number](0268-missing-number) 🟢
-- [347. Top K Frequent Elements](0347-top-k-frequent-elements) 🟡
-- [424. Longest Repeating Character Replacement](0424-longest-repeating-character-replacement) 🟡
 
 </details>
 <details>
